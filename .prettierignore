@@ -1,0 +1,39 @@
+node_modules
+dist
+apps/board/.next*
+**/.next*
+**/next-env.d.ts
+*.tsbuildinfo
+services
+bun.lock
+.env*
+coverage
+# Prettier has no parser for these extension-less Git/config dotfiles or TOML; without them
+# `bun run format:check` aborts with "Error occurred when checking code style" and hides real findings.
+.gitattributes
+.gitignore
+.dockerignore
+.prettierignore
+.gitleaks.toml
+.editorconfig
+# Git hook scripts are extension-less POSIX shell files and abort the same way.
+.githooks
+# Prettier has no built-in Dockerfile parser, so this file also aborts the whole check.
+Dockerfile
+# Plain-text payloads (legal notices, hash manifests, layout contract snapshots) have no parser
+# in this Prettier version; each one aborts `bun run format:check` before any finding is reported.
+*.txt
+# The architecture generator owns these bytes and `bun run architecture:check:built` compares them
+# verbatim, so Prettier must not demand a different markdown layout for its output.
+docs/architecture/diagrams/**
+# Area indexes are generated verbatim by `build-index.mjs`; `docs:index:check` compares bytes.
+docs/*/INDEX.md
+# `bun run assets:export:docs` owns these bytes verbatim and `bun run assets:check:docs`
+# verifies them byte-for-byte, so Prettier must not demand a different layout for its output.
+docs/assets/moonwitness/**
+# `buf generate` owns these bytes verbatim (including trailing spaces in doc comments) and
+# `bun run contract:check` compares the generated tree byte-for-byte, so Prettier must not
+# rewrite them or the two gates would contradict each other permanently.
+contracts/generated
+task.json
+test-triggers.mjs

@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.turbo/
+.next/
+out/
+coverage/
+.cache/
+*.tsbuildinfo
+
+# env and local state
+.env
+.env.*
+!.env.example
+*.local
+.plan/
+tmp/
+temp/
+
+# logs and OS noise
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

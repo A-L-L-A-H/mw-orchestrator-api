@@ -1,0 +1,3 @@
+[run]
+# Force Node-compatible CLI shebangs to execute on Bun; never require Node.js on PATH.
+bun = true

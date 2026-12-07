@@ -1,0 +1,31 @@
+﻿{
+  "name": "@moonwitness/orm-organization",
+  "version": "2.1.0-rc.2",
+  "description": "Company-scoped departments, teams, positions and memberships addon",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc -p tsconfig.check.json && vitest run"
+  },
+  "dependencies": {
+    "@moonwitness/orm": "workspace:*",
+    "@moonwitness/orm-base": "workspace:*",
+    "objection": "3.1.5"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "5.0.3",
+    "better-sqlite3": "^13.0.3",
+    "knex": "^3.3.0",
+    "typescript": "~5.7.3",
+    "vitest": "5.0.3"
+  }
+}
+
