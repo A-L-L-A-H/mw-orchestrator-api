@@ -29,6 +29,7 @@ function signToken(
       iss: ISSUER,
       aud: AUDIENCE,
       exp: Math.floor(Date.now() / 1000) + 3600,
+      typ: 'access',
       ...claims,
     })
   );
@@ -56,7 +57,8 @@ function config(): IdentityAuthConfig {
 
 function withJwks(jwks: unknown) {
   const original = globalThis.fetch;
-  globalThis.fetch = (async () => new Response(JSON.stringify(jwks), { status: 200 })) as typeof fetch;
+  globalThis.fetch = (async () =>
+    new Response(JSON.stringify(jwks), { status: 200 })) as typeof fetch;
   return () => {
     globalThis.fetch = original;
   };
@@ -92,6 +94,9 @@ describe('identity-auth plugin', () => {
         email: 'a@example.com',
         role: 'admin',
         scope: 'read write',
+        platformAdmin: false,
+        machine: false,
+        tokenType: 'access',
       });
     } finally {
       restore();
@@ -108,9 +113,44 @@ describe('identity-auth plugin', () => {
         email: null,
         role: 'member',
         scope: '',
+        platformAdmin: false,
+        machine: false,
+        tokenType: 'access',
       });
     } finally {
       restore();
+    }
+  });
+
+  it('carries the platform-admin flag from the token', async () => {
+    const { token, jwks } = signToken({ sub: 'u', tid: 't', padmin: true });
+    const restore = withJwks(jwks);
+    try {
+      expect((await verifyIdentityToken(token, config()))?.platformAdmin).toBe(true);
+    } finally {
+      restore();
+    }
+  });
+
+  it('treats a non-boolean padmin claim as not platform admin', async () => {
+    const { token, jwks } = signToken({ sub: 'u', tid: 't', padmin: 'true' });
+    const restore = withJwks(jwks);
+    try {
+      expect((await verifyIdentityToken(token, config()))?.platformAdmin).toBe(false);
+    } finally {
+      restore();
+    }
+  });
+
+  it('marks client_credentials tokens as machine tokens', async () => {
+    for (const claims of [{ m2m: true }, { role: 'service' }]) {
+      const { token, jwks } = signToken({ sub: 'svc', tid: 't', ...claims });
+      const restore = withJwks(jwks);
+      try {
+        expect((await verifyIdentityToken(token, config()))?.machine).toBe(true);
+      } finally {
+        restore();
+      }
     }
   });
 
@@ -135,7 +175,21 @@ describe('identity-auth plugin', () => {
   });
 
   it('rejects an expired token', async () => {
-    const { token, jwks } = signToken({ sub: 'u', tid: 't', exp: Math.floor(Date.now() / 1000) - 60 });
+    const { token, jwks } = signToken({
+      sub: 'u',
+      tid: 't',
+      exp: Math.floor(Date.now() / 1000) - 60,
+    });
+    const restore = withJwks(jwks);
+    try {
+      expect(await verifyIdentityToken(token, config())).toBeNull();
+    } finally {
+      restore();
+    }
+  });
+
+  it('rejects a token without an expiry', async () => {
+    const { token, jwks } = signToken({ sub: 'u', tid: 't', exp: undefined });
     const restore = withJwks(jwks);
     try {
       expect(await verifyIdentityToken(token, config())).toBeNull();
@@ -176,7 +230,9 @@ describe('identity-auth plugin', () => {
   });
 
   it('extracts a bearer token only from a Bearer header', () => {
-    expect(bearerToken({ headers: { authorization: 'Bearer abc.def.ghi' } } as never)).toBe('abc.def.ghi');
+    expect(bearerToken({ headers: { authorization: 'Bearer abc.def.ghi' } } as never)).toBe(
+      'abc.def.ghi'
+    );
     expect(bearerToken({ headers: { authorization: 'Basic x' } } as never)).toBeNull();
     expect(bearerToken({ headers: {} } as never)).toBeNull();
   });

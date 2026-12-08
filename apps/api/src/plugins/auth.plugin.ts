@@ -23,6 +23,8 @@ export interface AuthContext {
   role: Role;
   partnerId?: number;
   companyId?: number;
+  /** mw-identity tenant UUID when the request authenticated through the identity path. */
+  identityTenantId?: string;
   groupPermissions: readonly GroupModelGrant[];
 }
 
@@ -102,24 +104,35 @@ const authPlugin: FastifyPluginAsync<AuthPluginOptions> = async (fastify, option
     if (request.method === 'OPTIONS' || url === undefined || isPublic(url)) return;
     let userId: number | undefined;
     let externalRole: Role | undefined;
+    let identityTenantId: string | undefined;
 
-    const externalToken = bearerToken(request);
-    if (externalToken && options.identity?.jwksUrl) {
-      const claims = await verifyIdentityToken(externalToken, options.identity).catch(() => null);
-      if (claims) {
-        try {
-          const resolved = await resolveIdentityUser(claims);
-          userId = resolved.userId;
-          const mappedRole: Role =
-            claims.role === 'superadmin' || claims.role === 'owner' ? 'superadmin' : 'user';
-          externalRole = mappedRole;
-        } catch (error) {
-          request.log.warn({ err: error }, 'identity user provisioning failed');
-          return reply
-            .code(401)
-            .header('WWW-Authenticate', 'Bearer')
-            .send({ success: false, error: 'Authentication required' });
-        }
+    // Branch on server config only, never on header presence (CodeQL js/user-controlled-bypass);
+    // verifyIdentityToken returns null for an empty or malformed token.
+    const claims = options.identity?.jwksUrl
+      ? await verifyIdentityToken(bearerToken(request) ?? '', options.identity).catch(() => null)
+      : null;
+    if (claims) {
+      // Machine credentials and ID tokens are not user sessions; accepting them
+      // would give a service client a human user's company-scoped permissions.
+      if (claims.machine || claims.tokenType === 'id') {
+        return reply
+          .code(401)
+          .header('WWW-Authenticate', 'Bearer')
+          .send({ success: false, error: 'Authentication required' });
+      }
+      try {
+        const resolved = await resolveIdentityUser(claims);
+        userId = resolved.userId;
+        identityTenantId = claims.tenantId;
+        // mw-identity roles are tenant-scoped (owner/admin/member/viewer). Only the
+        // platform-admin flag grants cross-tenant administrator rights here.
+        externalRole = claims.platformAdmin ? 'superadmin' : 'user';
+      } catch (error) {
+        request.log.warn({ err: error }, 'identity user provisioning failed');
+        return reply
+          .code(401)
+          .header('WWW-Authenticate', 'Bearer')
+          .send({ success: false, error: 'Authentication required' });
       }
     }
 
@@ -224,7 +237,14 @@ const authPlugin: FastifyPluginAsync<AuthPluginOptions> = async (fastify, option
       }
     }
 
-    request.auth = { userId, role, partnerId, companyId, groupPermissions };
+    request.auth = {
+      userId,
+      role,
+      partnerId,
+      companyId,
+      ...(identityTenantId === undefined ? {} : { identityTenantId }),
+      groupPermissions,
+    };
     request.env = request.env.withContext({ userId, role, companyId });
   });
 };

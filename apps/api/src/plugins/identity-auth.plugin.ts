@@ -25,6 +25,12 @@ export interface IdentityClaims {
   email: string | null;
   role: string;
   scope: string;
+  /** mw-identity platform-admin flag. Only this grants cross-tenant administrator rights. */
+  platformAdmin: boolean;
+  /** m2m=true marks a client_credentials token, which must never become a user session. */
+  machine: boolean;
+  /** typ identifies the token kind issued by mw-identity (access, id, session). */
+  tokenType: string | null;
 }
 
 interface Jwk {
@@ -124,7 +130,8 @@ export async function verifyIdentityToken(
   const audiences = Array.isArray(payload.aud) ? payload.aud : [payload.aud];
   if (!audiences.includes(config.audience)) return null;
   const now = Math.floor(Date.now() / 1000);
-  if (typeof payload.exp === 'number' && payload.exp <= now) return null;
+  // exp is mandatory: a token without an expiry would otherwise stay valid forever.
+  if (typeof payload.exp !== 'number' || payload.exp <= now) return null;
   if (typeof payload.sub !== 'string' || payload.sub.length === 0) return null;
 
   const tenantId = payload[config.tenantClaim];
@@ -136,6 +143,9 @@ export async function verifyIdentityToken(
     email: typeof payload.email === 'string' ? payload.email : null,
     role: typeof payload.role === 'string' ? payload.role : 'member',
     scope: typeof payload.scope === 'string' ? payload.scope : '',
+    platformAdmin: payload.padmin === true,
+    machine: payload.m2m === true || payload.role === 'service',
+    tokenType: typeof payload.typ === 'string' ? payload.typ : null,
   };
 }
 
