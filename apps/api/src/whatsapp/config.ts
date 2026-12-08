@@ -54,7 +54,13 @@ export function readWhatsAppGatewayConfig(
 }
 
 export function validateWhatsAppProductionConfig(env: NodeJS.ProcessEnv = process.env): void {
-  if (env.NODE_ENV === 'production') readWhatsAppGatewayConfig(env);
+  const whatsAppConfigured =
+    Boolean(env.WHATSAPP_GATEWAY_USERNAME?.trim()) ||
+    Boolean(env.WHATSAPP_GATEWAY_PASSWORD?.trim()) ||
+    Boolean(env.WHATSAPP_GATEWAY_URL?.trim());
+  if (env.NODE_ENV === 'production' && whatsAppConfigured) {
+    readWhatsAppGatewayConfig(env);
+  }
   const webhookUrl = env.WHATSAPP_WEBHOOK_URL;
   const webhookSecret = env.WHATSAPP_WEBHOOK_SECRET;
   if (Boolean(webhookUrl) !== Boolean(webhookSecret)) {
