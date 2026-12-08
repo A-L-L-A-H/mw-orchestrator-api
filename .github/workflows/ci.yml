@@ -103,4 +103,4 @@ jobs:
           fi
           bun pm ls --all | grep -E 'vitest|objection|knex' || true
       - name: Test
-        run: bun test
+        run: bun run test
