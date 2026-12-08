@@ -30,8 +30,8 @@ services:
       REDIS_URL: ${REDIS_URL:-}
       MW_PAY_URL: ${MW_PAY_URL:-https://pay.e-isp.id}
       MW_WEBHOOK_URL: ${MW_WEBHOOK_URL:-}
-      IDENTITY_JWKS_URL: ${IDENTITY_JWKS_URL:-https://identity.e-isp.id/oauth2/jwks}
-      IDENTITY_ISSUER: ${IDENTITY_ISSUER:-https://identity.e-isp.id}
+      IDENTITY_JWKS_URL: ${IDENTITY_JWKS_URL:-https://identity.apps.e-isp.id/oauth2/jwks}
+      IDENTITY_ISSUER: ${IDENTITY_ISSUER:-https://identity.apps.e-isp.id}
       IDENTITY_AUDIENCE: ${IDENTITY_AUDIENCE:-mw-identity}
       IDENTITY_TENANT_CLAIM: ${IDENTITY_TENANT_CLAIM:-tid}
       ATTACHMENT_STORAGE_DRIVER: ${ATTACHMENT_STORAGE_DRIVER:-s3}
