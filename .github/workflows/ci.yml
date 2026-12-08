@@ -19,7 +19,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      
+
       - name: Install pinned gitleaks CLI
         shell: bash
         run: |
@@ -91,5 +91,16 @@ jobs:
         run: bun run typecheck
       - name: Build
         run: bun run build
+      - name: Report test toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          bun --version
+          if [ -x apps/api/node_modules/.bin/vitest ]; then
+            apps/api/node_modules/.bin/vitest --version
+          else
+            bunx vitest --version
+          fi
+          bun pm ls --all | grep -E 'vitest|objection|knex' || true
       - name: Test
         run: bun test
