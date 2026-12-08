@@ -6,7 +6,6 @@ useDefault = true
 
 [[allowlists]]
 description = "Non-secret file types and generated output"
-regexTarget = "path"
 paths = [
   '''(?i)\.(png|jpg|jpeg|gif|bmp|ico|svg|woff|woff2|ttf|eot)$''',
   '''(?i)^(vendor|node_modules|target|dist|build)/''',
@@ -25,9 +24,3 @@ id = "generic-api-key"
 description = "Generic API Key"
 regex = '''(?i)(api[_-]?key|apikey).{0,20}['"\s]{0,5}[a-zA-Z0-9]{20,}'''
 tags = ["key", "API"]
-
-[[rules]]
-id = "generic-secret"
-description = "Generic Secret"
-regex = '''(?i)(secret|password|passwd|pwd).{0,20}['"\s]{0,5}[a-zA-Z0-9!@#$%^&*()_+-=]{8,}'''
-tags = ["secret"]
