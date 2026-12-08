@@ -44,5 +44,125 @@ services:
       ATTACHMENT_S3_ACCESS_KEY: ${ATTACHMENT_S3_ACCESS_KEY:?ATTACHMENT_S3_ACCESS_KEY must be set in Coolify}
       ATTACHMENT_S3_SECRET_KEY: ${ATTACHMENT_S3_SECRET_KEY:?ATTACHMENT_S3_SECRET_KEY must be set in Coolify}
 
+  jobs-worker:
+    build: .
+    command: ['bun', 'apps/api/dist/commands/jobs-worker.js']
+    expose:
+      - '9091'
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 2m
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:size=32m,noexec,nosuid
+    volumes:
+      - attachments:/var/lib/moonwitness/attachments
+    environment:
+      NODE_ENV: production
+      WORKER_HEALTH_HOST: 0.0.0.0
+      JOBS_WORKER_HEALTH_PORT: 9091
+      DATABASE_URL: ${DATABASE_URL:?DATABASE_URL must be set in Coolify}
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET must be set in Coolify}
+      METRICS_TOKEN: ${METRICS_TOKEN:?METRICS_TOKEN must be set in Coolify}
+      ATTACHMENT_STORAGE_DRIVER: ${ATTACHMENT_STORAGE_DRIVER:-s3}
+      ATTACHMENT_S3_ENDPOINT: ${ATTACHMENT_S3_ENDPOINT:?ATTACHMENT_S3_ENDPOINT must be set in Coolify}
+      ATTACHMENT_S3_BUCKET: ${ATTACHMENT_S3_BUCKET:?ATTACHMENT_S3_BUCKET must be set in Coolify}
+      ATTACHMENT_S3_ACCESS_KEY: ${ATTACHMENT_S3_ACCESS_KEY:?ATTACHMENT_S3_ACCESS_KEY must be set in Coolify}
+      ATTACHMENT_S3_SECRET_KEY: ${ATTACHMENT_S3_SECRET_KEY:?ATTACHMENT_S3_SECRET_KEY must be set in Coolify}
+    healthcheck:
+      test:
+        - CMD
+        - bun
+        - -e
+        - "fetch('http://127.0.0.1:9091/readyz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+      interval: 30s
+      timeout: 5s
+      start_period: 90s
+      retries: 3
+
+  jobs-scheduler:
+    build: .
+    command: ['bun', 'apps/api/dist/commands/jobs-scheduler.js']
+    expose:
+      - '9092'
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 30s
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:size=32m,noexec,nosuid
+    volumes:
+      - attachments:/var/lib/moonwitness/attachments
+    environment:
+      NODE_ENV: production
+      WORKER_HEALTH_HOST: 0.0.0.0
+      JOBS_SCHEDULER_HEALTH_PORT: 9092
+      DATABASE_URL: ${DATABASE_URL:?DATABASE_URL must be set in Coolify}
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET must be set in Coolify}
+      METRICS_TOKEN: ${METRICS_TOKEN:?METRICS_TOKEN must be set in Coolify}
+      ATTACHMENT_STORAGE_DRIVER: ${ATTACHMENT_STORAGE_DRIVER:-s3}
+      ATTACHMENT_S3_ENDPOINT: ${ATTACHMENT_S3_ENDPOINT:?ATTACHMENT_S3_ENDPOINT must be set in Coolify}
+      ATTACHMENT_S3_BUCKET: ${ATTACHMENT_S3_BUCKET:?ATTACHMENT_S3_BUCKET must be set in Coolify}
+      ATTACHMENT_S3_ACCESS_KEY: ${ATTACHMENT_S3_ACCESS_KEY:?ATTACHMENT_S3_ACCESS_KEY must be set in Coolify}
+      ATTACHMENT_S3_SECRET_KEY: ${ATTACHMENT_S3_SECRET_KEY:?ATTACHMENT_S3_SECRET_KEY must be set in Coolify}
+    healthcheck:
+      test:
+        - CMD
+        - bun
+        - -e
+        - "fetch('http://127.0.0.1:9092/readyz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+      interval: 30s
+      timeout: 5s
+      start_period: 60s
+      retries: 3
+
+  outbox-worker:
+    build: .
+    command: ['bun', 'apps/api/dist/commands/outbox-worker.js']
+    expose:
+      - '9093'
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 2m
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:size=32m,noexec,nosuid
+    volumes:
+      - attachments:/var/lib/moonwitness/attachments
+    environment:
+      NODE_ENV: production
+      WORKER_HEALTH_HOST: 0.0.0.0
+      OUTBOX_WORKER_HEALTH_PORT: 9093
+      DATABASE_URL: ${DATABASE_URL:?DATABASE_URL must be set in Coolify}
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET must be set in Coolify}
+      METRICS_TOKEN: ${METRICS_TOKEN:?METRICS_TOKEN must be set in Coolify}
+      ATTACHMENT_STORAGE_DRIVER: ${ATTACHMENT_STORAGE_DRIVER:-s3}
+      ATTACHMENT_S3_ENDPOINT: ${ATTACHMENT_S3_ENDPOINT:?ATTACHMENT_S3_ENDPOINT must be set in Coolify}
+      ATTACHMENT_S3_BUCKET: ${ATTACHMENT_S3_BUCKET:?ATTACHMENT_S3_BUCKET must be set in Coolify}
+      ATTACHMENT_S3_ACCESS_KEY: ${ATTACHMENT_S3_ACCESS_KEY:?ATTACHMENT_S3_ACCESS_KEY must be set in Coolify}
+      ATTACHMENT_S3_SECRET_KEY: ${ATTACHMENT_S3_SECRET_KEY:?ATTACHMENT_S3_SECRET_KEY must be set in Coolify}
+    healthcheck:
+      test:
+        - CMD
+        - bun
+        - -e
+        - "fetch('http://127.0.0.1:9093/readyz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+      interval: 30s
+      timeout: 5s
+      start_period: 90s
+      retries: 3
+
 volumes:
   attachments:
