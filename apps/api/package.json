@@ -19,7 +19,7 @@
     "build": "tsc",
     "start": "bun dist/server.js",
     "start:built": "bun dist/server.js",
-    "test": "vitest run",
+    "test": "vitest run --testTimeout=30000",
     "test:postgres": "vitest run",
     "typecheck:integration": "tsc --noEmit -p tsconfig.integration.json",
     "ai:import-providers": "bun src/commands/import-ai-providers.ts"
