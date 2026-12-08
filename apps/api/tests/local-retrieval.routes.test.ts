@@ -1,5 +1,5 @@
 import Fastify from 'fastify';
-import { readQuranPassageSnapshot } from '@moonwitness/corpus';
+import { readQuranPassageSnapshot } from '@moonwitness/orm-corpus';
 import { installAddons } from '@moonwitness/orm';
 import { manifest as baseManifest } from '@moonwitness/orm-base';
 import { jobsManifest } from '@moonwitness/jobs';

@@ -1,5 +1,5 @@
 import Fastify from 'fastify';
-import { readQuranPassage, readTextualWitnessPassage } from '@moonwitness/corpus';
+import { readQuranPassage, readTextualWitnessPassage } from '@moonwitness/orm-corpus';
 import { workflowRoutes } from '../src/routes/workflow.routes.js';
 import { resolveCorpusDataRoot } from '../src/routes/corpus.routes.js';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';

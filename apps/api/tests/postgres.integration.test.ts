@@ -68,7 +68,7 @@ import { resolveCorpusDataRoot } from '../src/routes/corpus.routes.js';
 import { verifyDefaultBaseAccounts } from '../src/startup-checks.js';
 import { createPostgresKnexConfig } from '../src/config/knexfile.js';
 import { LocalFileAttachmentStorage, type AttachmentStorage } from '@moonwitness/orm-storage';
-import { readQuranPassage } from '@moonwitness/corpus';
+import { readQuranPassage } from '@moonwitness/orm-corpus';
 import {
   activateResearchGraphRelease,
   createResearchGraphRelease,

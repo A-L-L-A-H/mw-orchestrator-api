@@ -24,29 +24,29 @@
         "@fastify/sensible": "^6.0.6",
         "@fastify/swagger": "^9.9.1",
         "@fastify/swagger-ui": "^6.1.1",
-        "@moonwitness/ai-routing": "workspace:*",
-        "@moonwitness/auth": "workspace:*",
-        "@moonwitness/corpus": "workspace:*",
-        "@moonwitness/jobs": "workspace:*",
-        "@moonwitness/knowledge": "workspace:*",
-        "@moonwitness/local-ai": "workspace:*",
-        "@moonwitness/logger": "workspace:*",
-        "@moonwitness/orm": "workspace:*",
-        "@moonwitness/orm-ai-gateway": "workspace:*",
-        "@moonwitness/orm-ai-routing": "workspace:*",
-        "@moonwitness/orm-ai-usage": "workspace:*",
-        "@moonwitness/orm-base": "workspace:*",
-        "@moonwitness/orm-integration": "workspace:*",
-        "@moonwitness/orm-knowledge": "workspace:*",
-        "@moonwitness/orm-notification": "workspace:*",
-        "@moonwitness/orm-organization": "workspace:*",
-        "@moonwitness/orm-paas": "workspace:*",
-        "@moonwitness/orm-project": "workspace:*",
-        "@moonwitness/orm-request": "workspace:*",
-        "@moonwitness/orm-storage": "workspace:*",
-        "@moonwitness/orm-workflow": "workspace:*",
-        "@moonwitness/research": "workspace:*",
-        "@moonwitness/types": "workspace:*",
+        "@moonwitness/ai-routing": "2.1.0-rc.2",
+        "@moonwitness/auth": "2.1.0-rc.2",
+        "@moonwitness/jobs": "2.1.0-rc.2",
+        "@moonwitness/knowledge": "2.1.0-rc.5",
+        "@moonwitness/local-ai": "2.1.0-rc.2",
+        "@moonwitness/logger": "2.1.0-rc.2",
+        "@moonwitness/orm": "2.1.0-rc.2",
+        "@moonwitness/orm-ai-gateway": "2.1.0-rc.2",
+        "@moonwitness/orm-ai-routing": "2.1.0-rc.2",
+        "@moonwitness/orm-ai-usage": "2.1.0-rc.2",
+        "@moonwitness/orm-base": "2.1.0-rc.2",
+        "@moonwitness/orm-corpus": "2.1.0-rc.2",
+        "@moonwitness/orm-integration": "2.1.0-rc.2",
+        "@moonwitness/orm-knowledge": "2.1.0-rc.5",
+        "@moonwitness/orm-notification": "2.1.0-rc.2",
+        "@moonwitness/orm-organization": "2.1.0-rc.2",
+        "@moonwitness/orm-paas": "2.1.0-rc.2",
+        "@moonwitness/orm-project": "2.1.0-rc.2",
+        "@moonwitness/orm-request": "2.1.0-rc.2",
+        "@moonwitness/orm-storage": "2.1.0-rc.2",
+        "@moonwitness/orm-workflow": "2.1.0-rc.2",
+        "@moonwitness/research": "2.1.0-rc.5",
+        "@moonwitness/types": "2.1.0-rc.2",
         "cron-parser": "^5.4.0",
         "dotenv": "^18.0.5",
         "fastify": "^5.12.6",
@@ -58,7 +58,7 @@
         "sharp": "0.35.5",
       },
       "devDependencies": {
-        "@moonwitness/client": "workspace:*",
+        "@moonwitness/client": "2.1.0-rc.2",
         "@types/better-sqlite3": "^9.6.0",
         "@types/node": "^26.6.4",
         "@types/pg": "^8.23.1",
@@ -66,403 +66,6 @@
         "better-sqlite3": "^13.0.3",
         "typescript": "~5.7.3",
         "vitest": "^5.0.3",
-      },
-    },
-    "packages/ai-routing": {
-      "name": "@moonwitness/ai-routing",
-      "version": "2.1.0-rc.2",
-      "devDependencies": {
-        "@types/node": "^26.6.4",
-        "typescript": "~5.7.3",
-        "vitest": "^5.0.3",
-      },
-    },
-    "packages/auth": {
-      "name": "@moonwitness/auth",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/orm": "workspace:*",
-        "@moonwitness/orm-base": "workspace:*",
-        "objection": "3.1.5",
-      },
-      "devDependencies": {
-        "@types/node": "^26.6.4",
-        "@vitest/coverage-v8": "5.0.3",
-        "better-sqlite3": "^13.0.3",
-        "knex": "^3.3.0",
-        "typescript": "~5.7.3",
-        "vitest": "^5.0.3",
-      },
-    },
-    "packages/client": {
-      "name": "@moonwitness/client",
-      "version": "2.1.0-rc.2",
-      "devDependencies": {
-        "@types/node": "^26.6.4",
-        "typescript": "~5.7.3",
-        "vitest": "^5.0.3",
-      },
-    },
-    "packages/cloud-contract": {
-      "name": "@moonwitness/cloud-contract",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "ajv": "^8.20.0",
-        "ajv-formats": "^3.0.1",
-      },
-      "devDependencies": {
-        "@types/node": "^26.6.4",
-        "typescript": "~5.7.3",
-        "vitest": "^5.0.3",
-      },
-    },
-    "packages/corpus": {
-      "name": "@moonwitness/corpus",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/knowledge": "workspace:*",
-      },
-      "devDependencies": {
-        "@types/node": "^26.6.4",
-        "typescript": "~5.7.3",
-        "vitest": "^5.0.3",
-      },
-    },
-    "packages/eslint-config": {
-      "name": "@moonwitness/eslint-config",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@eslint/js": "^10.0.1",
-        "eslint-config-prettier": "^10.1.8",
-        "typescript-eslint": "^8.71.0",
-      },
-      "peerDependencies": {
-        "eslint": ">=9.0.0",
-      },
-    },
-    "packages/jobs": {
-      "name": "@moonwitness/jobs",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/orm": "workspace:*",
-        "@moonwitness/orm-ai-gateway": "workspace:*",
-        "@moonwitness/orm-base": "workspace:*",
-        "cron-parser": "^5.4.0",
-        "objection": "3.1.5",
-      },
-      "devDependencies": {
-        "@vitest/coverage-v8": "5.0.3",
-        "better-sqlite3": "^13.0.3",
-        "knex": "^3.3.0",
-        "typescript": "~5.7.3",
-        "vitest": "^5.0.3",
-      },
-    },
-    "packages/knowledge": {
-      "name": "@moonwitness/knowledge",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "ajv": "^8.20.0",
-        "ajv-formats": "^3.0.1",
-      },
-      "devDependencies": {
-        "@types/node": "^26.6.4",
-        "typescript": "~5.7.3",
-        "vitest": "^5.0.3",
-      },
-    },
-    "packages/local-ai": {
-      "name": "@moonwitness/local-ai",
-      "version": "2.1.0-rc.2",
-      "devDependencies": {
-        "@types/node": "^26.6.4",
-        "typescript": "~5.7.3",
-        "vitest": "^5.0.3",
-      },
-    },
-    "packages/logger": {
-      "name": "@moonwitness/logger",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "pino": "^9.14.0",
-        "pino-pretty": "^13.1.3",
-      },
-      "devDependencies": {
-        "@types/node": "^26.6.4",
-        "typescript": "~5.7.3",
-        "vitest": "^5.0.3",
-      },
-    },
-    "packages/orm": {
-      "name": "@moonwitness/orm",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/types": "workspace:*",
-        "knex": "^3.3.0",
-        "objection": "3.1.5",
-      },
-      "devDependencies": {
-        "@vitest/coverage-v8": "5.0.3",
-        "typescript": "~5.7.3",
-        "vitest": "^5.0.3",
-      },
-    },
-    "packages/orm-ai-gateway": {
-      "name": "@moonwitness/orm-ai-gateway",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/orm": "workspace:*",
-        "@moonwitness/orm-base": "workspace:*",
-      },
-      "devDependencies": {
-        "@types/better-sqlite3": "^9.6.0",
-        "@vitest/coverage-v8": "5.0.3",
-        "better-sqlite3": "^13.0.3",
-        "knex": "^3.3.0",
-        "objection": "3.1.5",
-        "typescript": "~5.7.3",
-        "vitest": "5.0.3",
-      },
-    },
-    "packages/orm-ai-routing": {
-      "name": "@moonwitness/orm-ai-routing",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/ai-routing": "workspace:*",
-        "@moonwitness/orm": "workspace:*",
-        "@moonwitness/orm-base": "workspace:*",
-        "@moonwitness/types": "workspace:*",
-      },
-      "devDependencies": {
-        "@types/better-sqlite3": "^9.6.0",
-        "@vitest/coverage-v8": "5.0.3",
-        "better-sqlite3": "^13.0.3",
-        "knex": "^3.3.0",
-        "objection": "3.1.5",
-        "typescript": "~5.7.3",
-        "vitest": "5.0.3",
-      },
-    },
-    "packages/orm-ai-usage": {
-      "name": "@moonwitness/orm-ai-usage",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/ai-routing": "workspace:*",
-        "@moonwitness/orm": "workspace:*",
-        "@moonwitness/orm-ai-gateway": "workspace:*",
-        "@moonwitness/orm-base": "workspace:*",
-      },
-      "devDependencies": {
-        "@types/better-sqlite3": "^9.6.0",
-        "@vitest/coverage-v8": "5.0.3",
-        "better-sqlite3": "^13.0.3",
-        "knex": "^3.3.0",
-        "objection": "3.1.5",
-        "typescript": "~5.7.3",
-        "vitest": "5.0.3",
-      },
-    },
-    "packages/orm-base": {
-      "name": "@moonwitness/orm-base",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/orm": "workspace:*",
-        "objection": "3.1.5",
-      },
-      "devDependencies": {
-        "@vitest/coverage-v8": "5.0.3",
-        "better-sqlite3": "^13.0.3",
-        "knex": "^3.3.0",
-        "typescript": "~5.7.3",
-        "vitest": "^5.0.3",
-      },
-    },
-    "packages/orm-integration": {
-      "name": "@moonwitness/orm-integration",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/jobs": "workspace:*",
-        "@moonwitness/orm": "workspace:*",
-        "@moonwitness/orm-base": "workspace:*",
-        "@moonwitness/types": "workspace:*",
-      },
-      "devDependencies": {
-        "@types/better-sqlite3": "^9.6.0",
-        "@vitest/coverage-v8": "5.0.3",
-        "better-sqlite3": "^13.0.3",
-        "knex": "^3.3.0",
-        "objection": "3.1.5",
-        "typescript": "~5.7.3",
-        "vitest": "5.0.3",
-      },
-    },
-    "packages/orm-knowledge": {
-      "name": "@moonwitness/orm-knowledge",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/corpus": "workspace:*",
-        "@moonwitness/knowledge": "workspace:*",
-        "@moonwitness/orm": "workspace:*",
-        "@moonwitness/orm-base": "workspace:*",
-        "@moonwitness/orm-workflow": "workspace:*",
-        "@moonwitness/research": "workspace:*",
-        "objection": "3.1.5",
-      },
-      "devDependencies": {
-        "@moonwitness/jobs": "workspace:*",
-        "@moonwitness/orm-notification": "workspace:*",
-        "@vitest/coverage-v8": "5.0.3",
-        "better-sqlite3": "^13.0.3",
-        "knex": "^3.3.0",
-        "pg": "^8.23.1",
-        "typescript": "~5.7.3",
-        "vitest": "5.0.3",
-      },
-    },
-    "packages/orm-notification": {
-      "name": "@moonwitness/orm-notification",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/jobs": "workspace:*",
-        "@moonwitness/orm": "workspace:*",
-        "@moonwitness/orm-base": "workspace:*",
-        "@moonwitness/types": "workspace:*",
-      },
-      "devDependencies": {
-        "@vitest/coverage-v8": "5.0.3",
-        "better-sqlite3": "^13.0.3",
-        "knex": "^3.3.0",
-        "typescript": "~5.7.3",
-        "vitest": "5.0.3",
-      },
-    },
-    "packages/orm-organization": {
-      "name": "@moonwitness/orm-organization",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/orm": "workspace:*",
-        "@moonwitness/orm-base": "workspace:*",
-        "objection": "3.1.5",
-      },
-      "devDependencies": {
-        "@vitest/coverage-v8": "5.0.3",
-        "better-sqlite3": "^13.0.3",
-        "knex": "^3.3.0",
-        "typescript": "~5.7.3",
-        "vitest": "5.0.3",
-      },
-    },
-    "packages/orm-paas": {
-      "name": "@moonwitness/orm-paas",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/orm": "workspace:*",
-        "@moonwitness/orm-base": "workspace:*",
-        "@moonwitness/types": "workspace:*",
-      },
-      "devDependencies": {
-        "@types/better-sqlite3": "^9.6.0",
-        "@vitest/coverage-v8": "5.0.3",
-        "better-sqlite3": "^13.0.3",
-        "knex": "^3.3.0",
-        "objection": "3.1.5",
-        "typescript": "~5.7.3",
-        "vitest": "5.0.3",
-      },
-    },
-    "packages/orm-project": {
-      "name": "@moonwitness/orm-project",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/orm": "workspace:*",
-        "@moonwitness/orm-base": "workspace:*",
-        "@moonwitness/types": "workspace:*",
-        "objection": "3.1.5",
-      },
-      "devDependencies": {
-        "@vitest/coverage-v8": "5.0.3",
-        "better-sqlite3": "^13.0.3",
-        "knex": "^3.3.0",
-        "typescript": "~5.7.3",
-        "vitest": "^5.0.3",
-      },
-    },
-    "packages/orm-request": {
-      "name": "@moonwitness/orm-request",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/jobs": "workspace:*",
-        "@moonwitness/orm": "workspace:*",
-        "@moonwitness/orm-base": "workspace:*",
-        "@moonwitness/orm-notification": "workspace:*",
-        "@moonwitness/orm-workflow": "workspace:*",
-      },
-      "devDependencies": {
-        "@types/better-sqlite3": "^9.6.0",
-        "@vitest/coverage-v8": "5.0.3",
-        "better-sqlite3": "^13.0.3",
-        "knex": "^3.3.0",
-        "objection": "3.1.5",
-        "typescript": "~5.7.3",
-        "vitest": "5.0.3",
-      },
-    },
-    "packages/orm-storage": {
-      "name": "@moonwitness/orm-storage",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@aws-sdk/client-s3": "^3.1156.0",
-        "@aws-sdk/lib-storage": "^3.1156.0",
-        "@aws-sdk/s3-presigned-post": "^3.1156.0",
-        "@moonwitness/orm": "workspace:*",
-        "@moonwitness/types": "workspace:*",
-        "@smithy/node-http-handler": "^4.12.1",
-      },
-      "devDependencies": {
-        "@types/node": "^26.6.4",
-        "@vitest/coverage-v8": "5.0.3",
-        "typescript": "~5.7.3",
-        "vitest": "5.0.3",
-      },
-    },
-    "packages/orm-workflow": {
-      "name": "@moonwitness/orm-workflow",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/jobs": "workspace:*",
-        "@moonwitness/orm": "workspace:*",
-        "@moonwitness/orm-base": "workspace:*",
-        "@moonwitness/orm-notification": "workspace:*",
-        "@moonwitness/types": "workspace:*",
-      },
-      "devDependencies": {
-        "@types/better-sqlite3": "^9.6.0",
-        "@vitest/coverage-v8": "5.0.3",
-        "better-sqlite3": "^13.0.3",
-        "knex": "^3.3.0",
-        "objection": "3.1.5",
-        "typescript": "~5.7.3",
-        "vitest": "5.0.3",
-      },
-    },
-    "packages/research": {
-      "name": "@moonwitness/research",
-      "version": "2.1.0-rc.2",
-      "dependencies": {
-        "@moonwitness/knowledge": "workspace:*",
-        "ajv": "^8.20.0",
-      },
-      "devDependencies": {
-        "@types/node": "^26.6.4",
-        "typescript": "~5.7.3",
-        "vitest": "5.0.3",
-      },
-    },
-    "packages/types": {
-      "name": "@moonwitness/types",
-      "version": "2.1.0-rc.2",
-      "devDependencies": {
-        "typescript": "~5.7.3",
       },
     },
   },
@@ -664,59 +267,55 @@
 
     "@lukeed/ms": ["@lukeed/ms@2.0.2", "", {}, "sha512-9I2Zn6+NJLfaGoz9jN3lpwDgAYvfGeNYdbAIjJOqzs4Tpc+VU3Jqq4IofSUBKajiDS8k9fZIg18/z13mpk1bsA=="],
 
-    "@moonwitness/ai-routing": ["@moonwitness/ai-routing@workspace:packages/ai-routing"],
+    "@moonwitness/ai-routing": ["@moonwitness/ai-routing@2.1.0-rc.2", "", {}, "sha512-9QLWFiHpT3YSvVx3nOzLlUXKurOUWrh7zywScd/uHH3XpcFmwGR45if2DlrezuSfaalumLR0wWBkRvuxVt57xA=="],
 
     "@moonwitness/api": ["@moonwitness/api@workspace:apps/api"],
 
-    "@moonwitness/auth": ["@moonwitness/auth@workspace:packages/auth"],
+    "@moonwitness/auth": ["@moonwitness/auth@2.1.0-rc.2", "", { "dependencies": { "@moonwitness/orm": "2.1.0-rc.2", "@moonwitness/orm-base": "2.1.0-rc.2", "objection": "^3.1.5" } }, "sha512-1h3rdVTTXjFauX2pWN5s187c8oZD754JqWk60konKg9mnbSy1Ehug0DG5UxUpKnzBe4UeGR1RfS7K1bljg3Avg=="],
 
-    "@moonwitness/client": ["@moonwitness/client@workspace:packages/client"],
+    "@moonwitness/client": ["@moonwitness/client@2.1.0-rc.2", "", {}, "sha512-YtF0jSpPDRYYLExDeCdHS16oAnkZ4o1FcwV8XDAtVnS28IxcdjDLmBCaz+/m8CvHH66nh1mWCzTodWaFUzE3Fg=="],
 
-    "@moonwitness/cloud-contract": ["@moonwitness/cloud-contract@workspace:packages/cloud-contract"],
+    "@moonwitness/jobs": ["@moonwitness/jobs@2.1.0-rc.2", "", { "dependencies": { "@moonwitness/orm": "2.1.0-rc.2", "@moonwitness/orm-ai-gateway": "2.1.0-rc.2", "@moonwitness/orm-base": "2.1.0-rc.2", "cron-parser": "^5.4.0", "objection": "^3.1.5" } }, "sha512-EgVn8bqG8BTBfT1oZrNsG+VrHDlnGLtVzRtEnK/8ZAjFQJ+WhJudQngvQIFzl41HzKxcjD3M10h/AVUpEANA1A=="],
 
-    "@moonwitness/corpus": ["@moonwitness/corpus@workspace:packages/corpus"],
+    "@moonwitness/knowledge": ["@moonwitness/knowledge@2.1.0-rc.5", "", { "dependencies": { "ajv": "^8.20.0", "ajv-formats": "^3.0.1" } }, "sha512-/SoIHT7EBTQQyH3Yx19oxbuT9MwwN5C9RLaA3QWjiORei4wJHhFBS7nrlptAOFbPC+0jEp3SkgClumwwe3KDyA=="],
 
-    "@moonwitness/eslint-config": ["@moonwitness/eslint-config@workspace:packages/eslint-config"],
+    "@moonwitness/local-ai": ["@moonwitness/local-ai@2.1.0-rc.2", "", {}, "sha512-NG6oDqsClxkJiudayHTIAQrCKhQzLIpdtRDCx3CpLaECDZvqa+cPS8dXFUPJXmfT0Lgo/+yLZEi+6l+uFRLmVA=="],
 
-    "@moonwitness/jobs": ["@moonwitness/jobs@workspace:packages/jobs"],
+    "@moonwitness/logger": ["@moonwitness/logger@2.1.0-rc.2", "", { "dependencies": { "pino": "^9.14.0", "pino-pretty": "^13.1.3" } }, "sha512-PudgFpqg0/L5x9l8zrBq4+NI/SusFROPBKYzjhNjcljrpuC3fwto2yNJLbBPwTGBuB80PFhXTlFlPvrcmjckpA=="],
 
-    "@moonwitness/knowledge": ["@moonwitness/knowledge@workspace:packages/knowledge"],
+    "@moonwitness/orm": ["@moonwitness/orm@2.1.0-rc.2", "", { "dependencies": { "@moonwitness/types": "2.1.0-rc.2", "knex": "^3.3.0", "objection": "^3.1.5" } }, "sha512-Ij3ibYRc6WP/96T6SWLhtHYugu+OtfV4SH5nfKd1C+0jRteolLpaUc/wwOS3u93MY6QooxFMOowIM7AwHVfuAA=="],
 
-    "@moonwitness/local-ai": ["@moonwitness/local-ai@workspace:packages/local-ai"],
+    "@moonwitness/orm-ai-gateway": ["@moonwitness/orm-ai-gateway@2.1.0-rc.2", "", { "dependencies": { "@moonwitness/orm": "2.1.0-rc.2", "@moonwitness/orm-base": "2.1.0-rc.2" } }, "sha512-Q2J0X5bODgTqkKF8LY2o6qG6Oo5VEtKk2F4x6bNsbk5ddOM2A7UTigVwgcAmRJ0tTItJ+5FNS1uYLBSBUhqTfw=="],
 
-    "@moonwitness/logger": ["@moonwitness/logger@workspace:packages/logger"],
+    "@moonwitness/orm-ai-routing": ["@moonwitness/orm-ai-routing@2.1.0-rc.2", "", { "dependencies": { "@moonwitness/ai-routing": "2.1.0-rc.2", "@moonwitness/orm": "2.1.0-rc.2", "@moonwitness/orm-base": "2.1.0-rc.2", "@moonwitness/types": "2.1.0-rc.2" } }, "sha512-FCPsMQ3/bM3IRnV+gr8L++CbexRe92+5SqLjaglVwllK4/s5rlKhv3n+ttVUUwJo4wotqkZoa0o7cMOC//VQ8A=="],
 
-    "@moonwitness/orm": ["@moonwitness/orm@workspace:packages/orm"],
+    "@moonwitness/orm-ai-usage": ["@moonwitness/orm-ai-usage@2.1.0-rc.2", "", { "dependencies": { "@moonwitness/ai-routing": "2.1.0-rc.2", "@moonwitness/orm": "2.1.0-rc.2", "@moonwitness/orm-ai-gateway": "2.1.0-rc.2", "@moonwitness/orm-base": "2.1.0-rc.2" } }, "sha512-0OWn1Ex/kB1l/IbcUU+qIkSXIxW6TmGj20V3gHdcNTLDrlgT0qOG0DMn90IPv/1My6QUdm3cOt3aO/2A5Rf8Gg=="],
 
-    "@moonwitness/orm-ai-gateway": ["@moonwitness/orm-ai-gateway@workspace:packages/orm-ai-gateway"],
+    "@moonwitness/orm-base": ["@moonwitness/orm-base@2.1.0-rc.2", "", { "dependencies": { "@moonwitness/orm": "2.1.0-rc.2", "objection": "^3.1.5" } }, "sha512-AHhJB7mhMIejlUtke1tsyj0/a7ViSU3C9zTBIoEFk8DOtacT7WY/H6ADhSc92h/ZRl5PUXAkLdzOCswaVIT1Zg=="],
 
-    "@moonwitness/orm-ai-routing": ["@moonwitness/orm-ai-routing@workspace:packages/orm-ai-routing"],
+    "@moonwitness/orm-corpus": ["@moonwitness/orm-corpus@2.1.0-rc.2", "", { "dependencies": { "@moonwitness/knowledge": "2.1.0-rc.2" } }, "sha512-7pV4kMNOoG0WqmvgOFfojbwq7I+Deff7VXOspt+j1zqGPjhOKpE0SqbXqXNG7v6BZpRrVu+tMYQpyjnfMnC8uA=="],
 
-    "@moonwitness/orm-ai-usage": ["@moonwitness/orm-ai-usage@workspace:packages/orm-ai-usage"],
+    "@moonwitness/orm-integration": ["@moonwitness/orm-integration@2.1.0-rc.2", "", { "dependencies": { "@moonwitness/jobs": "2.1.0-rc.2", "@moonwitness/orm": "2.1.0-rc.2", "@moonwitness/orm-base": "2.1.0-rc.2", "@moonwitness/types": "2.1.0-rc.2" } }, "sha512-paVuiJ3ykdaS1DQmagwfJVwaM/vOvdeFU4slM9kX3F/v1zRhVGSpqx2bep25AYeE2KHsstK05BTpMYSWDZGsEQ=="],
 
-    "@moonwitness/orm-base": ["@moonwitness/orm-base@workspace:packages/orm-base"],
+    "@moonwitness/orm-knowledge": ["@moonwitness/orm-knowledge@2.1.0-rc.5", "", { "dependencies": { "@moonwitness/knowledge": "2.1.0-rc.5", "@moonwitness/orm": "2.1.0-rc.2", "@moonwitness/orm-base": "2.1.0-rc.2", "@moonwitness/orm-corpus": "2.1.0-rc.2", "@moonwitness/orm-workflow": "2.1.0-rc.2", "@moonwitness/research": "2.1.0-rc.5", "objection": "^3.1.5" } }, "sha512-7XzNkl1+t7hCtf6QIaPlnm1ghnpbSP3JlHZs1n/+TSZp2xm9SygfX0ZQew0fTElhP5j6K0FAnaNXoiOUTQiOuw=="],
 
-    "@moonwitness/orm-integration": ["@moonwitness/orm-integration@workspace:packages/orm-integration"],
+    "@moonwitness/orm-notification": ["@moonwitness/orm-notification@2.1.0-rc.2", "", { "dependencies": { "@moonwitness/jobs": "2.1.0-rc.2", "@moonwitness/orm": "2.1.0-rc.2", "@moonwitness/orm-base": "2.1.0-rc.2", "@moonwitness/types": "2.1.0-rc.2" } }, "sha512-zY5S6EooaSqJiu63JDCbx2XkocBvJ4qa7c66+164MDbr1WnWY1W+VNkD4YhoVGI3SGfbeEvlhC+eO04qGLBuBg=="],
 
-    "@moonwitness/orm-knowledge": ["@moonwitness/orm-knowledge@workspace:packages/orm-knowledge"],
+    "@moonwitness/orm-organization": ["@moonwitness/orm-organization@2.1.0-rc.2", "", { "dependencies": { "@moonwitness/orm": "2.1.0-rc.2", "@moonwitness/orm-base": "2.1.0-rc.2", "objection": "^3.1.5" } }, "sha512-QDaexnW66G3uVbs+OcJipyS9oN0KZyyjReEUiWHBBCUuPOlomWiuP8mXkiofi1X0ND42fKXA6KuPPkJxGRybxw=="],
 
-    "@moonwitness/orm-notification": ["@moonwitness/orm-notification@workspace:packages/orm-notification"],
+    "@moonwitness/orm-paas": ["@moonwitness/orm-paas@2.1.0-rc.2", "", { "dependencies": { "@moonwitness/orm": "2.1.0-rc.2", "@moonwitness/orm-base": "2.1.0-rc.2", "@moonwitness/types": "2.1.0-rc.2" } }, "sha512-8hex3LusasqzdEue8zPJRSi0cLs8GZXguV2Tt0Csuybdch0jvNfnN5VPsQGtEjmI39Bk++6ckhoKyK32fp5kMA=="],
 
-    "@moonwitness/orm-organization": ["@moonwitness/orm-organization@workspace:packages/orm-organization"],
+    "@moonwitness/orm-project": ["@moonwitness/orm-project@2.1.0-rc.2", "", { "dependencies": { "@moonwitness/orm": "2.1.0-rc.2", "@moonwitness/orm-base": "2.1.0-rc.2", "@moonwitness/types": "2.1.0-rc.2", "objection": "^3.1.5" } }, "sha512-Vs2CZwNV/f39NZaU9oUp38pisnx9jvh2JAC/iE5F2mRP7V2EN8PraR1DCQUl80zWPB3epgrc+kYTEczYuQbTig=="],
 
-    "@moonwitness/orm-paas": ["@moonwitness/orm-paas@workspace:packages/orm-paas"],
+    "@moonwitness/orm-request": ["@moonwitness/orm-request@2.1.0-rc.2", "", { "dependencies": { "@moonwitness/jobs": "2.1.0-rc.2", "@moonwitness/orm": "2.1.0-rc.2", "@moonwitness/orm-base": "2.1.0-rc.2", "@moonwitness/orm-notification": "2.1.0-rc.2", "@moonwitness/orm-workflow": "2.1.0-rc.2" } }, "sha512-pIQw4D4r+uJIaYI7uxDjq1Eq3G/s7JA4GDsJvZ36xA+pHXlqqF9+1z38sb/F5vC4ydahQsC8tEfbO32B40cvtw=="],
 
-    "@moonwitness/orm-project": ["@moonwitness/orm-project@workspace:packages/orm-project"],
+    "@moonwitness/orm-storage": ["@moonwitness/orm-storage@2.1.0-rc.2", "", { "dependencies": { "@aws-sdk/client-s3": "^3.1156.0", "@aws-sdk/lib-storage": "^3.1156.0", "@aws-sdk/s3-presigned-post": "^3.1156.0", "@moonwitness/orm": "2.1.0-rc.2", "@moonwitness/types": "2.1.0-rc.2", "@smithy/node-http-handler": "^4.12.1" } }, "sha512-F6N5eYz25W4hmxaHO6XoNqIJo1w0zNIt+bdpY8APwwxUIjDPcqQQDP9Gnecc9TfTjaQGmNy86l9GBOy7f1d4ng=="],
 
-    "@moonwitness/orm-request": ["@moonwitness/orm-request@workspace:packages/orm-request"],
+    "@moonwitness/orm-workflow": ["@moonwitness/orm-workflow@2.1.0-rc.2", "", { "dependencies": { "@moonwitness/jobs": "2.1.0-rc.2", "@moonwitness/orm": "2.1.0-rc.2", "@moonwitness/orm-base": "2.1.0-rc.2", "@moonwitness/orm-notification": "2.1.0-rc.2", "@moonwitness/types": "2.1.0-rc.2" } }, "sha512-odTh02rL85iNlndj0+jnbXuuQpCA1SiwYfcfndoLyXsnos/tEHG6yFCq34miRgstFpc00zO8lXBRd1LIJD8YFA=="],
 
-    "@moonwitness/orm-storage": ["@moonwitness/orm-storage@workspace:packages/orm-storage"],
+    "@moonwitness/research": ["@moonwitness/research@2.1.0-rc.5", "", { "dependencies": { "@moonwitness/knowledge": "2.1.0-rc.5", "ajv": "^8.20.0" } }, "sha512-3cdyQh6Mu8+dHUVWBF90h6qOUKzFvkrEzcbJhDp2Oy/HJSTa/CG1536wtBhGdIVE4IBPBzSwI0Z+zBWVlEZhBQ=="],
 
-    "@moonwitness/orm-workflow": ["@moonwitness/orm-workflow@workspace:packages/orm-workflow"],
-
-    "@moonwitness/research": ["@moonwitness/research@workspace:packages/research"],
-
-    "@moonwitness/types": ["@moonwitness/types@workspace:packages/types"],
+    "@moonwitness/types": ["@moonwitness/types@2.1.0-rc.2", "", {}, "sha512-2GwLdxWbTmMu0csa7VhTo/JoFpLsAC7lTkoSSrhDUhgcIjBpMsonBpTWeJ+WTm7VNDRyTzhAROoBHp/y/Ju0bg=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.160.0", "", {}, "sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA=="],
 
@@ -820,7 +419,7 @@
 
     "acorn-jsx": ["acorn-jsx@5.3.2", "", { "peerDependencies": { "acorn": "^6.0.0 || ^7.0.0 || ^8.0.0" } }, "sha512-rq9s+JNhf0IChjtDXxllJ7g41oZk5SlXtp0LHwyA5cejwn7vKmKp4pPri6YEePv2PU65sAsegbXtIinmDFDXgQ=="],
 
-    "ajv": ["ajv@8.20.0", "", { "dependencies": { "fast-deep-equal": "^3.1.3", "fast-uri": "^3.0.1", "json-schema-traverse": "^1.0.0", "require-from-string": "^2.0.2" } }, "sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA=="],
+    "ajv": ["ajv@6.15.0", "", { "dependencies": { "fast-deep-equal": "^3.1.1", "fast-json-stable-stringify": "^2.0.0", "json-schema-traverse": "^0.4.1", "uri-js": "^4.2.2" } }, "sha512-fgFx7Hfoq60ytK2c7DhnF8jIvzYgOMxfugjLOSMHjLIPgenqa7S7oaagATUq99mV6IYvN2tRmC0wnTYX6iPbMw=="],
 
     "ajv-formats": ["ajv-formats@3.0.1", "", { "dependencies": { "ajv": "^8.0.0" } }, "sha512-8iUql50EUR+uUcdRQ3HDqa6EVyo3docL8g5WJ3FNcWmu62IbkGUue/pEyLBW8VGKKucTPgqeks4fIU1DA4yowQ=="],
 
@@ -1020,7 +619,7 @@
 
     "json-schema-resolver": ["json-schema-resolver@3.0.0", "", { "dependencies": { "debug": "^4.1.1", "fast-uri": "^3.0.5", "rfdc": "^1.1.4" } }, "sha512-HqMnbz0tz2DaEJ3ntsqtx3ezzZyDE7G56A/pPY/NGmrPu76UzsWquOpHFRAf5beTNXoH2LU5cQePVvRli1nchA=="],
 
-    "json-schema-traverse": ["json-schema-traverse@1.0.0", "", {}, "sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug=="],
+    "json-schema-traverse": ["json-schema-traverse@0.4.1", "", {}, "sha512-xbbCH5dCYU5T8LcEhhuh7HJ88HXuW3qsI3Y0zOZFKfZEHcpWiHU/Jxzk629Brsab/mMiHQti9wMP+845RPe3Vg=="],
 
     "json-stable-stringify-without-jsonify": ["json-stable-stringify-without-jsonify@1.0.1", "", {}, "sha512-Bdboy+l7tA3OGW6FjyFHWkP5LuByj1Tk33Ljyq0axyzdk9//JSi2u3fP1QSmd1KNwq6VOKYGlAu87CisVir6Pw=="],
 
@@ -1102,7 +701,7 @@
 
     "obliterator": ["obliterator@2.0.5", "", {}, "sha512-42CPE9AhahZRsMNslczq0ctAEtqk8Eka26QofnqC346BZdHDySk3LWka23LI7ULIw11NmltpiLagIq8gBozxTw=="],
 
-    "obug": ["obug@3.0.0", "", {}, "sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw=="],
+    "obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
 
     "on-exit-leak-free": ["on-exit-leak-free@2.1.2", "", {}, "sha512-0eJJY6hXLGf1udHwfNftBqH+g73EU4B504nZeKpz1sYRKafAghwxEJunB2O7rDZkL4PGfsMVnTXZ2EjibbqcsA=="],
 
@@ -1296,67 +895,31 @@
 
     "@eslint-community/eslint-utils/eslint-visitor-keys": ["eslint-visitor-keys@3.4.3", "", {}, "sha512-wpc+LXeiyiisxPlEkUzU6svyS1frIO3Mgxj1fdy7Pm8Ygzguax2N3Fa/D/ag1WqbOprdI+uY6wMUl8/a2G+iag=="],
 
+    "@fastify/ajv-compiler/ajv": ["ajv@8.20.0", "", { "dependencies": { "fast-deep-equal": "^3.1.3", "fast-uri": "^3.0.1", "json-schema-traverse": "^1.0.0", "require-from-string": "^2.0.2" } }, "sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA=="],
+
     "@fastify/ajv-compiler/fast-uri": ["fast-uri@4.2.4", "", {}, "sha512-ARrctoImibWG27hlPe0Gc93d6HwZBYipqd9QhnXyYzS101vKmqx2J/1R8kzhnnYTph0umtJqu9rqIuYtVDaAOg=="],
 
     "@fastify/multipart/fastify-plugin": ["fastify-plugin@5.1.0", "", {}, "sha512-FAIDA8eovSt5qcDgcBvDuX/v0Cjz0ohGhENZ/wpc3y+oZCY2afZ9Baqql3g/lC+OHRnciQol4ww7tuthOb9idw=="],
 
-    "@moonwitness/orm-ai-gateway/@vitest/coverage-v8": ["@vitest/coverage-v8@5.0.3", "", { "dependencies": { "@bcoe/v8-coverage": "^1.0.2", "@vitest/istanbul-lib-coverage": "^1.0.0", "@vitest/istanbul-lib-report": "^1.0.0", "ast-v8-to-istanbul": "^1.0.5", "magicast": "^0.5.4", "obug": "^2.1.4", "std-env": "^4.2.0", "tinyrainbow": "^3.1.1" }, "peerDependencies": { "@vitest/browser": "5.0.3", "vitest": "5.0.3" }, "optionalPeers": ["@vitest/browser"] }, "sha512-+klsyz7BvT1vCU28Zkfzms1Ia78XD0V41U3FUtRaa3S+vOr/EXvK1O6BvVD7l1RzEjm6SONR2aybOvDDf9u0mQ=="],
+    "@moonwitness/knowledge/ajv": ["ajv@8.20.0", "", { "dependencies": { "fast-deep-equal": "^3.1.3", "fast-uri": "^3.0.1", "json-schema-traverse": "^1.0.0", "require-from-string": "^2.0.2" } }, "sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA=="],
 
-    "@moonwitness/orm-ai-gateway/vitest": ["vitest@5.0.3", "", { "dependencies": { "@types/chai": "^5.2.2", "@vitest/mocker": "5.0.3", "chai": "^6.2.2", "es-module-lexer": "^2.3.2", "expect-type": "^1.4.0", "magic-string": "^1.2.3", "obug": "^2.1.4", "picomatch": "^4.0.7", "std-env": "^4.2.0", "tinybench": "^6.1.4", "tinyexec": "^1.3.0", "tinyglobby": "^0.2.17", "why-is-node-running": "3.2.1" }, "peerDependencies": { "@edge-runtime/vm": "*", "@opentelemetry/api": "^1.9.0", "@types/node": "^22.0.0 || >=24.0.0", "@vitest/browser-playwright": "5.0.3", "@vitest/browser-preview": "5.0.3", "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0", "@vitest/coverage-istanbul": "5.0.3", "@vitest/coverage-v8": "5.0.3", "@vitest/ui": "5.0.3", "happy-dom": "*", "jsdom": "*", "vite": "^6.4.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["@edge-runtime/vm", "@opentelemetry/api", "@types/node", "@vitest/browser-playwright", "@vitest/browser-preview", "@vitest/browser-webdriverio", "@vitest/coverage-istanbul", "@vitest/coverage-v8", "@vitest/ui", "happy-dom", "jsdom"], "bin": { "vitest": "./vitest.mjs" } }, "sha512-xMw97S3rjdtj5dkVat7jCsqWBpvchs3RlpQctUqwJD0KkERk40vz2fJ77lDwW/Vzh/pk18eItYAzkodhSes3jQ=="],
+    "@moonwitness/orm-corpus/@moonwitness/knowledge": ["@moonwitness/knowledge@2.1.0-rc.2", "", { "dependencies": { "ajv": "^8.20.0", "ajv-formats": "^3.0.1" } }, "sha512-6zHf4D0vN03exgv3U3Wcr0/mX/XEzjtmcqiixwvvRW3WGeKCTrL1jfqmQVQwMqMKzRjY/XvfkCywn4Omlw6keA=="],
 
-    "@moonwitness/orm-ai-routing/@vitest/coverage-v8": ["@vitest/coverage-v8@5.0.3", "", { "dependencies": { "@bcoe/v8-coverage": "^1.0.2", "@vitest/istanbul-lib-coverage": "^1.0.0", "@vitest/istanbul-lib-report": "^1.0.0", "ast-v8-to-istanbul": "^1.0.5", "magicast": "^0.5.4", "obug": "^2.1.4", "std-env": "^4.2.0", "tinyrainbow": "^3.1.1" }, "peerDependencies": { "@vitest/browser": "5.0.3", "vitest": "5.0.3" }, "optionalPeers": ["@vitest/browser"] }, "sha512-+klsyz7BvT1vCU28Zkfzms1Ia78XD0V41U3FUtRaa3S+vOr/EXvK1O6BvVD7l1RzEjm6SONR2aybOvDDf9u0mQ=="],
-
-    "@moonwitness/orm-ai-routing/vitest": ["vitest@5.0.3", "", { "dependencies": { "@types/chai": "^5.2.2", "@vitest/mocker": "5.0.3", "chai": "^6.2.2", "es-module-lexer": "^2.3.2", "expect-type": "^1.4.0", "magic-string": "^1.2.3", "obug": "^2.1.4", "picomatch": "^4.0.7", "std-env": "^4.2.0", "tinybench": "^6.1.4", "tinyexec": "^1.3.0", "tinyglobby": "^0.2.17", "why-is-node-running": "3.2.1" }, "peerDependencies": { "@edge-runtime/vm": "*", "@opentelemetry/api": "^1.9.0", "@types/node": "^22.0.0 || >=24.0.0", "@vitest/browser-playwright": "5.0.3", "@vitest/browser-preview": "5.0.3", "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0", "@vitest/coverage-istanbul": "5.0.3", "@vitest/coverage-v8": "5.0.3", "@vitest/ui": "5.0.3", "happy-dom": "*", "jsdom": "*", "vite": "^6.4.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["@edge-runtime/vm", "@opentelemetry/api", "@types/node", "@vitest/browser-playwright", "@vitest/browser-preview", "@vitest/browser-webdriverio", "@vitest/coverage-istanbul", "@vitest/coverage-v8", "@vitest/ui", "happy-dom", "jsdom"], "bin": { "vitest": "./vitest.mjs" } }, "sha512-xMw97S3rjdtj5dkVat7jCsqWBpvchs3RlpQctUqwJD0KkERk40vz2fJ77lDwW/Vzh/pk18eItYAzkodhSes3jQ=="],
-
-    "@moonwitness/orm-ai-usage/@vitest/coverage-v8": ["@vitest/coverage-v8@5.0.3", "", { "dependencies": { "@bcoe/v8-coverage": "^1.0.2", "@vitest/istanbul-lib-coverage": "^1.0.0", "@vitest/istanbul-lib-report": "^1.0.0", "ast-v8-to-istanbul": "^1.0.5", "magicast": "^0.5.4", "obug": "^2.1.4", "std-env": "^4.2.0", "tinyrainbow": "^3.1.1" }, "peerDependencies": { "@vitest/browser": "5.0.3", "vitest": "5.0.3" }, "optionalPeers": ["@vitest/browser"] }, "sha512-+klsyz7BvT1vCU28Zkfzms1Ia78XD0V41U3FUtRaa3S+vOr/EXvK1O6BvVD7l1RzEjm6SONR2aybOvDDf9u0mQ=="],
-
-    "@moonwitness/orm-ai-usage/vitest": ["vitest@5.0.3", "", { "dependencies": { "@types/chai": "^5.2.2", "@vitest/mocker": "5.0.3", "chai": "^6.2.2", "es-module-lexer": "^2.3.2", "expect-type": "^1.4.0", "magic-string": "^1.2.3", "obug": "^2.1.4", "picomatch": "^4.0.7", "std-env": "^4.2.0", "tinybench": "^6.1.4", "tinyexec": "^1.3.0", "tinyglobby": "^0.2.17", "why-is-node-running": "3.2.1" }, "peerDependencies": { "@edge-runtime/vm": "*", "@opentelemetry/api": "^1.9.0", "@types/node": "^22.0.0 || >=24.0.0", "@vitest/browser-playwright": "5.0.3", "@vitest/browser-preview": "5.0.3", "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0", "@vitest/coverage-istanbul": "5.0.3", "@vitest/coverage-v8": "5.0.3", "@vitest/ui": "5.0.3", "happy-dom": "*", "jsdom": "*", "vite": "^6.4.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["@edge-runtime/vm", "@opentelemetry/api", "@types/node", "@vitest/browser-playwright", "@vitest/browser-preview", "@vitest/browser-webdriverio", "@vitest/coverage-istanbul", "@vitest/coverage-v8", "@vitest/ui", "happy-dom", "jsdom"], "bin": { "vitest": "./vitest.mjs" } }, "sha512-xMw97S3rjdtj5dkVat7jCsqWBpvchs3RlpQctUqwJD0KkERk40vz2fJ77lDwW/Vzh/pk18eItYAzkodhSes3jQ=="],
-
-    "@moonwitness/orm-integration/@vitest/coverage-v8": ["@vitest/coverage-v8@5.0.3", "", { "dependencies": { "@bcoe/v8-coverage": "^1.0.2", "@vitest/istanbul-lib-coverage": "^1.0.0", "@vitest/istanbul-lib-report": "^1.0.0", "ast-v8-to-istanbul": "^1.0.5", "magicast": "^0.5.4", "obug": "^2.1.4", "std-env": "^4.2.0", "tinyrainbow": "^3.1.1" }, "peerDependencies": { "@vitest/browser": "5.0.3", "vitest": "5.0.3" }, "optionalPeers": ["@vitest/browser"] }, "sha512-+klsyz7BvT1vCU28Zkfzms1Ia78XD0V41U3FUtRaa3S+vOr/EXvK1O6BvVD7l1RzEjm6SONR2aybOvDDf9u0mQ=="],
-
-    "@moonwitness/orm-integration/vitest": ["vitest@5.0.3", "", { "dependencies": { "@types/chai": "^5.2.2", "@vitest/mocker": "5.0.3", "chai": "^6.2.2", "es-module-lexer": "^2.3.2", "expect-type": "^1.4.0", "magic-string": "^1.2.3", "obug": "^2.1.4", "picomatch": "^4.0.7", "std-env": "^4.2.0", "tinybench": "^6.1.4", "tinyexec": "^1.3.0", "tinyglobby": "^0.2.17", "why-is-node-running": "3.2.1" }, "peerDependencies": { "@edge-runtime/vm": "*", "@opentelemetry/api": "^1.9.0", "@types/node": "^22.0.0 || >=24.0.0", "@vitest/browser-playwright": "5.0.3", "@vitest/browser-preview": "5.0.3", "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0", "@vitest/coverage-istanbul": "5.0.3", "@vitest/coverage-v8": "5.0.3", "@vitest/ui": "5.0.3", "happy-dom": "*", "jsdom": "*", "vite": "^6.4.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["@edge-runtime/vm", "@opentelemetry/api", "@types/node", "@vitest/browser-playwright", "@vitest/browser-preview", "@vitest/browser-webdriverio", "@vitest/coverage-istanbul", "@vitest/coverage-v8", "@vitest/ui", "happy-dom", "jsdom"], "bin": { "vitest": "./vitest.mjs" } }, "sha512-xMw97S3rjdtj5dkVat7jCsqWBpvchs3RlpQctUqwJD0KkERk40vz2fJ77lDwW/Vzh/pk18eItYAzkodhSes3jQ=="],
-
-    "@moonwitness/orm-knowledge/@vitest/coverage-v8": ["@vitest/coverage-v8@5.0.3", "", { "dependencies": { "@bcoe/v8-coverage": "^1.0.2", "@vitest/istanbul-lib-coverage": "^1.0.0", "@vitest/istanbul-lib-report": "^1.0.0", "ast-v8-to-istanbul": "^1.0.5", "magicast": "^0.5.4", "obug": "^2.1.4", "std-env": "^4.2.0", "tinyrainbow": "^3.1.1" }, "peerDependencies": { "@vitest/browser": "5.0.3", "vitest": "5.0.3" }, "optionalPeers": ["@vitest/browser"] }, "sha512-+klsyz7BvT1vCU28Zkfzms1Ia78XD0V41U3FUtRaa3S+vOr/EXvK1O6BvVD7l1RzEjm6SONR2aybOvDDf9u0mQ=="],
-
-    "@moonwitness/orm-knowledge/vitest": ["vitest@5.0.3", "", { "dependencies": { "@types/chai": "^5.2.2", "@vitest/mocker": "5.0.3", "chai": "^6.2.2", "es-module-lexer": "^2.3.2", "expect-type": "^1.4.0", "magic-string": "^1.2.3", "obug": "^2.1.4", "picomatch": "^4.0.7", "std-env": "^4.2.0", "tinybench": "^6.1.4", "tinyexec": "^1.3.0", "tinyglobby": "^0.2.17", "why-is-node-running": "3.2.1" }, "peerDependencies": { "@edge-runtime/vm": "*", "@opentelemetry/api": "^1.9.0", "@types/node": "^22.0.0 || >=24.0.0", "@vitest/browser-playwright": "5.0.3", "@vitest/browser-preview": "5.0.3", "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0", "@vitest/coverage-istanbul": "5.0.3", "@vitest/coverage-v8": "5.0.3", "@vitest/ui": "5.0.3", "happy-dom": "*", "jsdom": "*", "vite": "^6.4.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["@edge-runtime/vm", "@opentelemetry/api", "@types/node", "@vitest/browser-playwright", "@vitest/browser-preview", "@vitest/browser-webdriverio", "@vitest/coverage-istanbul", "@vitest/coverage-v8", "@vitest/ui", "happy-dom", "jsdom"], "bin": { "vitest": "./vitest.mjs" } }, "sha512-xMw97S3rjdtj5dkVat7jCsqWBpvchs3RlpQctUqwJD0KkERk40vz2fJ77lDwW/Vzh/pk18eItYAzkodhSes3jQ=="],
-
-    "@moonwitness/orm-notification/@vitest/coverage-v8": ["@vitest/coverage-v8@5.0.3", "", { "dependencies": { "@bcoe/v8-coverage": "^1.0.2", "@vitest/istanbul-lib-coverage": "^1.0.0", "@vitest/istanbul-lib-report": "^1.0.0", "ast-v8-to-istanbul": "^1.0.5", "magicast": "^0.5.4", "obug": "^2.1.4", "std-env": "^4.2.0", "tinyrainbow": "^3.1.1" }, "peerDependencies": { "@vitest/browser": "5.0.3", "vitest": "5.0.3" }, "optionalPeers": ["@vitest/browser"] }, "sha512-+klsyz7BvT1vCU28Zkfzms1Ia78XD0V41U3FUtRaa3S+vOr/EXvK1O6BvVD7l1RzEjm6SONR2aybOvDDf9u0mQ=="],
-
-    "@moonwitness/orm-notification/vitest": ["vitest@5.0.3", "", { "dependencies": { "@types/chai": "^5.2.2", "@vitest/mocker": "5.0.3", "chai": "^6.2.2", "es-module-lexer": "^2.3.2", "expect-type": "^1.4.0", "magic-string": "^1.2.3", "obug": "^2.1.4", "picomatch": "^4.0.7", "std-env": "^4.2.0", "tinybench": "^6.1.4", "tinyexec": "^1.3.0", "tinyglobby": "^0.2.17", "why-is-node-running": "3.2.1" }, "peerDependencies": { "@edge-runtime/vm": "*", "@opentelemetry/api": "^1.9.0", "@types/node": "^22.0.0 || >=24.0.0", "@vitest/browser-playwright": "5.0.3", "@vitest/browser-preview": "5.0.3", "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0", "@vitest/coverage-istanbul": "5.0.3", "@vitest/coverage-v8": "5.0.3", "@vitest/ui": "5.0.3", "happy-dom": "*", "jsdom": "*", "vite": "^6.4.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["@edge-runtime/vm", "@opentelemetry/api", "@types/node", "@vitest/browser-playwright", "@vitest/browser-preview", "@vitest/browser-webdriverio", "@vitest/coverage-istanbul", "@vitest/coverage-v8", "@vitest/ui", "happy-dom", "jsdom"], "bin": { "vitest": "./vitest.mjs" } }, "sha512-xMw97S3rjdtj5dkVat7jCsqWBpvchs3RlpQctUqwJD0KkERk40vz2fJ77lDwW/Vzh/pk18eItYAzkodhSes3jQ=="],
-
-    "@moonwitness/orm-organization/@vitest/coverage-v8": ["@vitest/coverage-v8@5.0.3", "", { "dependencies": { "@bcoe/v8-coverage": "^1.0.2", "@vitest/istanbul-lib-coverage": "^1.0.0", "@vitest/istanbul-lib-report": "^1.0.0", "ast-v8-to-istanbul": "^1.0.5", "magicast": "^0.5.4", "obug": "^2.1.4", "std-env": "^4.2.0", "tinyrainbow": "^3.1.1" }, "peerDependencies": { "@vitest/browser": "5.0.3", "vitest": "5.0.3" }, "optionalPeers": ["@vitest/browser"] }, "sha512-+klsyz7BvT1vCU28Zkfzms1Ia78XD0V41U3FUtRaa3S+vOr/EXvK1O6BvVD7l1RzEjm6SONR2aybOvDDf9u0mQ=="],
-
-    "@moonwitness/orm-organization/vitest": ["vitest@5.0.3", "", { "dependencies": { "@types/chai": "^5.2.2", "@vitest/mocker": "5.0.3", "chai": "^6.2.2", "es-module-lexer": "^2.3.2", "expect-type": "^1.4.0", "magic-string": "^1.2.3", "obug": "^2.1.4", "picomatch": "^4.0.7", "std-env": "^4.2.0", "tinybench": "^6.1.4", "tinyexec": "^1.3.0", "tinyglobby": "^0.2.17", "why-is-node-running": "3.2.1" }, "peerDependencies": { "@edge-runtime/vm": "*", "@opentelemetry/api": "^1.9.0", "@types/node": "^22.0.0 || >=24.0.0", "@vitest/browser-playwright": "5.0.3", "@vitest/browser-preview": "5.0.3", "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0", "@vitest/coverage-istanbul": "5.0.3", "@vitest/coverage-v8": "5.0.3", "@vitest/ui": "5.0.3", "happy-dom": "*", "jsdom": "*", "vite": "^6.4.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["@edge-runtime/vm", "@opentelemetry/api", "@types/node", "@vitest/browser-playwright", "@vitest/browser-preview", "@vitest/browser-webdriverio", "@vitest/coverage-istanbul", "@vitest/coverage-v8", "@vitest/ui", "happy-dom", "jsdom"], "bin": { "vitest": "./vitest.mjs" } }, "sha512-xMw97S3rjdtj5dkVat7jCsqWBpvchs3RlpQctUqwJD0KkERk40vz2fJ77lDwW/Vzh/pk18eItYAzkodhSes3jQ=="],
-
-    "@moonwitness/orm-paas/@vitest/coverage-v8": ["@vitest/coverage-v8@5.0.3", "", { "dependencies": { "@bcoe/v8-coverage": "^1.0.2", "@vitest/istanbul-lib-coverage": "^1.0.0", "@vitest/istanbul-lib-report": "^1.0.0", "ast-v8-to-istanbul": "^1.0.5", "magicast": "^0.5.4", "obug": "^2.1.4", "std-env": "^4.2.0", "tinyrainbow": "^3.1.1" }, "peerDependencies": { "@vitest/browser": "5.0.3", "vitest": "5.0.3" }, "optionalPeers": ["@vitest/browser"] }, "sha512-+klsyz7BvT1vCU28Zkfzms1Ia78XD0V41U3FUtRaa3S+vOr/EXvK1O6BvVD7l1RzEjm6SONR2aybOvDDf9u0mQ=="],
-
-    "@moonwitness/orm-paas/vitest": ["vitest@5.0.3", "", { "dependencies": { "@types/chai": "^5.2.2", "@vitest/mocker": "5.0.3", "chai": "^6.2.2", "es-module-lexer": "^2.3.2", "expect-type": "^1.4.0", "magic-string": "^1.2.3", "obug": "^2.1.4", "picomatch": "^4.0.7", "std-env": "^4.2.0", "tinybench": "^6.1.4", "tinyexec": "^1.3.0", "tinyglobby": "^0.2.17", "why-is-node-running": "3.2.1" }, "peerDependencies": { "@edge-runtime/vm": "*", "@opentelemetry/api": "^1.9.0", "@types/node": "^22.0.0 || >=24.0.0", "@vitest/browser-playwright": "5.0.3", "@vitest/browser-preview": "5.0.3", "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0", "@vitest/coverage-istanbul": "5.0.3", "@vitest/coverage-v8": "5.0.3", "@vitest/ui": "5.0.3", "happy-dom": "*", "jsdom": "*", "vite": "^6.4.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["@edge-runtime/vm", "@opentelemetry/api", "@types/node", "@vitest/browser-playwright", "@vitest/browser-preview", "@vitest/browser-webdriverio", "@vitest/coverage-istanbul", "@vitest/coverage-v8", "@vitest/ui", "happy-dom", "jsdom"], "bin": { "vitest": "./vitest.mjs" } }, "sha512-xMw97S3rjdtj5dkVat7jCsqWBpvchs3RlpQctUqwJD0KkERk40vz2fJ77lDwW/Vzh/pk18eItYAzkodhSes3jQ=="],
-
-    "@moonwitness/orm-request/@vitest/coverage-v8": ["@vitest/coverage-v8@5.0.3", "", { "dependencies": { "@bcoe/v8-coverage": "^1.0.2", "@vitest/istanbul-lib-coverage": "^1.0.0", "@vitest/istanbul-lib-report": "^1.0.0", "ast-v8-to-istanbul": "^1.0.5", "magicast": "^0.5.4", "obug": "^2.1.4", "std-env": "^4.2.0", "tinyrainbow": "^3.1.1" }, "peerDependencies": { "@vitest/browser": "5.0.3", "vitest": "5.0.3" }, "optionalPeers": ["@vitest/browser"] }, "sha512-+klsyz7BvT1vCU28Zkfzms1Ia78XD0V41U3FUtRaa3S+vOr/EXvK1O6BvVD7l1RzEjm6SONR2aybOvDDf9u0mQ=="],
-
-    "@moonwitness/orm-request/vitest": ["vitest@5.0.3", "", { "dependencies": { "@types/chai": "^5.2.2", "@vitest/mocker": "5.0.3", "chai": "^6.2.2", "es-module-lexer": "^2.3.2", "expect-type": "^1.4.0", "magic-string": "^1.2.3", "obug": "^2.1.4", "picomatch": "^4.0.7", "std-env": "^4.2.0", "tinybench": "^6.1.4", "tinyexec": "^1.3.0", "tinyglobby": "^0.2.17", "why-is-node-running": "3.2.1" }, "peerDependencies": { "@edge-runtime/vm": "*", "@opentelemetry/api": "^1.9.0", "@types/node": "^22.0.0 || >=24.0.0", "@vitest/browser-playwright": "5.0.3", "@vitest/browser-preview": "5.0.3", "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0", "@vitest/coverage-istanbul": "5.0.3", "@vitest/coverage-v8": "5.0.3", "@vitest/ui": "5.0.3", "happy-dom": "*", "jsdom": "*", "vite": "^6.4.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["@edge-runtime/vm", "@opentelemetry/api", "@types/node", "@vitest/browser-playwright", "@vitest/browser-preview", "@vitest/browser-webdriverio", "@vitest/coverage-istanbul", "@vitest/coverage-v8", "@vitest/ui", "happy-dom", "jsdom"], "bin": { "vitest": "./vitest.mjs" } }, "sha512-xMw97S3rjdtj5dkVat7jCsqWBpvchs3RlpQctUqwJD0KkERk40vz2fJ77lDwW/Vzh/pk18eItYAzkodhSes3jQ=="],
-
-    "@moonwitness/orm-storage/@vitest/coverage-v8": ["@vitest/coverage-v8@5.0.3", "", { "dependencies": { "@bcoe/v8-coverage": "^1.0.2", "@vitest/istanbul-lib-coverage": "^1.0.0", "@vitest/istanbul-lib-report": "^1.0.0", "ast-v8-to-istanbul": "^1.0.5", "magicast": "^0.5.4", "obug": "^2.1.4", "std-env": "^4.2.0", "tinyrainbow": "^3.1.1" }, "peerDependencies": { "@vitest/browser": "5.0.3", "vitest": "5.0.3" }, "optionalPeers": ["@vitest/browser"] }, "sha512-+klsyz7BvT1vCU28Zkfzms1Ia78XD0V41U3FUtRaa3S+vOr/EXvK1O6BvVD7l1RzEjm6SONR2aybOvDDf9u0mQ=="],
-
-    "@moonwitness/orm-storage/vitest": ["vitest@5.0.3", "", { "dependencies": { "@types/chai": "^5.2.2", "@vitest/mocker": "5.0.3", "chai": "^6.2.2", "es-module-lexer": "^2.3.2", "expect-type": "^1.4.0", "magic-string": "^1.2.3", "obug": "^2.1.4", "picomatch": "^4.0.7", "std-env": "^4.2.0", "tinybench": "^6.1.4", "tinyexec": "^1.3.0", "tinyglobby": "^0.2.17", "why-is-node-running": "3.2.1" }, "peerDependencies": { "@edge-runtime/vm": "*", "@opentelemetry/api": "^1.9.0", "@types/node": "^22.0.0 || >=24.0.0", "@vitest/browser-playwright": "5.0.3", "@vitest/browser-preview": "5.0.3", "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0", "@vitest/coverage-istanbul": "5.0.3", "@vitest/coverage-v8": "5.0.3", "@vitest/ui": "5.0.3", "happy-dom": "*", "jsdom": "*", "vite": "^6.4.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["@edge-runtime/vm", "@opentelemetry/api", "@types/node", "@vitest/browser-playwright", "@vitest/browser-preview", "@vitest/browser-webdriverio", "@vitest/coverage-istanbul", "@vitest/coverage-v8", "@vitest/ui", "happy-dom", "jsdom"], "bin": { "vitest": "./vitest.mjs" } }, "sha512-xMw97S3rjdtj5dkVat7jCsqWBpvchs3RlpQctUqwJD0KkERk40vz2fJ77lDwW/Vzh/pk18eItYAzkodhSes3jQ=="],
-
-    "@moonwitness/orm-workflow/@vitest/coverage-v8": ["@vitest/coverage-v8@5.0.3", "", { "dependencies": { "@bcoe/v8-coverage": "^1.0.2", "@vitest/istanbul-lib-coverage": "^1.0.0", "@vitest/istanbul-lib-report": "^1.0.0", "ast-v8-to-istanbul": "^1.0.5", "magicast": "^0.5.4", "obug": "^2.1.4", "std-env": "^4.2.0", "tinyrainbow": "^3.1.1" }, "peerDependencies": { "@vitest/browser": "5.0.3", "vitest": "5.0.3" }, "optionalPeers": ["@vitest/browser"] }, "sha512-+klsyz7BvT1vCU28Zkfzms1Ia78XD0V41U3FUtRaa3S+vOr/EXvK1O6BvVD7l1RzEjm6SONR2aybOvDDf9u0mQ=="],
-
-    "@moonwitness/orm-workflow/vitest": ["vitest@5.0.3", "", { "dependencies": { "@types/chai": "^5.2.2", "@vitest/mocker": "5.0.3", "chai": "^6.2.2", "es-module-lexer": "^2.3.2", "expect-type": "^1.4.0", "magic-string": "^1.2.3", "obug": "^2.1.4", "picomatch": "^4.0.7", "std-env": "^4.2.0", "tinybench": "^6.1.4", "tinyexec": "^1.3.0", "tinyglobby": "^0.2.17", "why-is-node-running": "3.2.1" }, "peerDependencies": { "@edge-runtime/vm": "*", "@opentelemetry/api": "^1.9.0", "@types/node": "^22.0.0 || >=24.0.0", "@vitest/browser-playwright": "5.0.3", "@vitest/browser-preview": "5.0.3", "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0", "@vitest/coverage-istanbul": "5.0.3", "@vitest/coverage-v8": "5.0.3", "@vitest/ui": "5.0.3", "happy-dom": "*", "jsdom": "*", "vite": "^6.4.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["@edge-runtime/vm", "@opentelemetry/api", "@types/node", "@vitest/browser-playwright", "@vitest/browser-preview", "@vitest/browser-webdriverio", "@vitest/coverage-istanbul", "@vitest/coverage-v8", "@vitest/ui", "happy-dom", "jsdom"], "bin": { "vitest": "./vitest.mjs" } }, "sha512-xMw97S3rjdtj5dkVat7jCsqWBpvchs3RlpQctUqwJD0KkERk40vz2fJ77lDwW/Vzh/pk18eItYAzkodhSes3jQ=="],
-
-    "@moonwitness/research/vitest": ["vitest@5.0.3", "", { "dependencies": { "@types/chai": "^5.2.2", "@vitest/mocker": "5.0.3", "chai": "^6.2.2", "es-module-lexer": "^2.3.2", "expect-type": "^1.4.0", "magic-string": "^1.2.3", "obug": "^2.1.4", "picomatch": "^4.0.7", "std-env": "^4.2.0", "tinybench": "^6.1.4", "tinyexec": "^1.3.0", "tinyglobby": "^0.2.17", "why-is-node-running": "3.2.1" }, "peerDependencies": { "@edge-runtime/vm": "*", "@opentelemetry/api": "^1.9.0", "@types/node": "^22.0.0 || >=24.0.0", "@vitest/browser-playwright": "5.0.3", "@vitest/browser-preview": "5.0.3", "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0", "@vitest/coverage-istanbul": "5.0.3", "@vitest/coverage-v8": "5.0.3", "@vitest/ui": "5.0.3", "happy-dom": "*", "jsdom": "*", "vite": "^6.4.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["@edge-runtime/vm", "@opentelemetry/api", "@types/node", "@vitest/browser-playwright", "@vitest/browser-preview", "@vitest/browser-webdriverio", "@vitest/coverage-istanbul", "@vitest/coverage-v8", "@vitest/ui", "happy-dom", "jsdom"], "bin": { "vitest": "./vitest.mjs" } }, "sha512-xMw97S3rjdtj5dkVat7jCsqWBpvchs3RlpQctUqwJD0KkERk40vz2fJ77lDwW/Vzh/pk18eItYAzkodhSes3jQ=="],
+    "@moonwitness/research/ajv": ["ajv@8.20.0", "", { "dependencies": { "fast-deep-equal": "^3.1.3", "fast-uri": "^3.0.1", "json-schema-traverse": "^1.0.0", "require-from-string": "^2.0.2" } }, "sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA=="],
 
     "@typescript-eslint/eslint-plugin/ignore": ["ignore@7.0.17", "", {}, "sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q=="],
 
-    "@vitest/coverage-v8/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
     "@vitest/coverage-v8/vitest": ["vitest@5.0.3", "", { "dependencies": { "@types/chai": "^5.2.2", "@vitest/mocker": "5.0.3", "chai": "^6.2.2", "es-module-lexer": "^2.3.2", "expect-type": "^1.4.0", "magic-string": "^1.2.3", "obug": "^2.1.4", "picomatch": "^4.0.7", "std-env": "^4.2.0", "tinybench": "^6.1.4", "tinyexec": "^1.3.0", "tinyglobby": "^0.2.17", "why-is-node-running": "3.2.1" }, "peerDependencies": { "@edge-runtime/vm": "*", "@opentelemetry/api": "^1.9.0", "@types/node": "^22.0.0 || >=24.0.0", "@vitest/browser-playwright": "5.0.3", "@vitest/browser-preview": "5.0.3", "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0", "@vitest/coverage-istanbul": "5.0.3", "@vitest/coverage-v8": "5.0.3", "@vitest/ui": "5.0.3", "happy-dom": "*", "jsdom": "*", "vite": "^6.4.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["@edge-runtime/vm", "@opentelemetry/api", "@types/node", "@vitest/browser-playwright", "@vitest/browser-preview", "@vitest/browser-webdriverio", "@vitest/coverage-istanbul", "@vitest/coverage-v8", "@vitest/ui", "happy-dom", "jsdom"], "bin": { "vitest": "./vitest.mjs" } }, "sha512-xMw97S3rjdtj5dkVat7jCsqWBpvchs3RlpQctUqwJD0KkERk40vz2fJ77lDwW/Vzh/pk18eItYAzkodhSes3jQ=="],
 
-    "eslint/ajv": ["ajv@6.15.0", "", { "dependencies": { "fast-deep-equal": "^3.1.1", "fast-json-stable-stringify": "^2.0.0", "json-schema-traverse": "^0.4.1", "uri-js": "^4.2.2" } }, "sha512-fgFx7Hfoq60ytK2c7DhnF8jIvzYgOMxfugjLOSMHjLIPgenqa7S7oaagATUq99mV6IYvN2tRmC0wnTYX6iPbMw=="],
+    "ajv-formats/ajv": ["ajv@8.20.0", "", { "dependencies": { "fast-deep-equal": "^3.1.3", "fast-uri": "^3.0.1", "json-schema-traverse": "^1.0.0", "require-from-string": "^2.0.2" } }, "sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA=="],
+
+    "fast-json-stringify/ajv": ["ajv@8.20.0", "", { "dependencies": { "fast-deep-equal": "^3.1.3", "fast-uri": "^3.0.1", "json-schema-traverse": "^1.0.0", "require-from-string": "^2.0.2" } }, "sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA=="],
 
     "fast-json-stringify/fast-uri": ["fast-uri@4.2.4", "", {}, "sha512-ARrctoImibWG27hlPe0Gc93d6HwZBYipqd9QhnXyYzS101vKmqx2J/1R8kzhnnYTph0umtJqu9rqIuYtVDaAOg=="],
 
     "knex/debug": ["debug@4.3.4", "", { "dependencies": { "ms": "2.1.2" }, "peerDependencies": { "supports-color": "*" }, "optionalPeers": ["supports-color"] }, "sha512-PRWFHuSU3eDtQJPvnNY7Jcket1j0t5OuOsFzPPzsekD52Zl8qUfFIPEiswXqIvHWGVHOgX+7G/vCNNhehwxfkQ=="],
+
+    "objection/ajv": ["ajv@8.20.0", "", { "dependencies": { "fast-deep-equal": "^3.1.3", "fast-uri": "^3.0.1", "json-schema-traverse": "^1.0.0", "require-from-string": "^2.0.2" } }, "sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA=="],
 
     "objection/ajv-formats": ["ajv-formats@2.1.1", "", { "dependencies": { "ajv": "^8.0.0" } }, "sha512-Wx0Kx52hxE7C18hkMEggYlEifqWZtYaRgouJor+WMdPnQyEK13vgEWyVNup7SoeeoLMsr4kf5h6dOW11I15MUA=="],
 
@@ -1368,109 +931,33 @@
 
     "qified/hookified": ["hookified@2.2.0", "", {}, "sha512-p/LgFzRN5FeoD3DLS6bkUapeye6E4SI6yJs6KetENd18S+FBthqYq2amJUWpt5z0EQwwHemidjY5OqJGEKm5uA=="],
 
-    "@moonwitness/orm-ai-gateway/@vitest/coverage-v8/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
+    "vitest/obug": ["obug@3.0.0", "", {}, "sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw=="],
 
-    "@moonwitness/orm-ai-gateway/vitest/@vitest/mocker": ["@vitest/mocker@5.0.3", "", { "dependencies": { "@jridgewell/trace-mapping": "0.3.31", "@vitest/spy": "5.0.3", "estree-walker": "^3.0.3", "magic-string": "^1.2.3" }, "peerDependencies": { "msw": "^2.4.9", "vite": "^6.0.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["msw", "vite"] }, "sha512-T8sWAIbkSyAjkwTcaEc3Iu0o9A27X1/kdXrizhZkGuSKScRQtRzclfAMpOTcGdXCsqxeWlpGy3XjqaW8CpLORg=="],
+    "@fastify/ajv-compiler/ajv/fast-uri": ["fast-uri@3.1.9", "", {}, "sha512-hS/0Wt3Ya043oKXs0sIxrMpKQITXhMLIrVAKKXi4gozGC9v7YRWVnXIZzjNPTO02M9BdxLCWqK1yRXgNziVyJQ=="],
 
-    "@moonwitness/orm-ai-gateway/vitest/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
+    "@fastify/ajv-compiler/ajv/json-schema-traverse": ["json-schema-traverse@1.0.0", "", {}, "sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug=="],
 
-    "@moonwitness/orm-ai-routing/@vitest/coverage-v8/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
+    "@moonwitness/knowledge/ajv/json-schema-traverse": ["json-schema-traverse@1.0.0", "", {}, "sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug=="],
 
-    "@moonwitness/orm-ai-routing/vitest/@vitest/mocker": ["@vitest/mocker@5.0.3", "", { "dependencies": { "@jridgewell/trace-mapping": "0.3.31", "@vitest/spy": "5.0.3", "estree-walker": "^3.0.3", "magic-string": "^1.2.3" }, "peerDependencies": { "msw": "^2.4.9", "vite": "^6.0.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["msw", "vite"] }, "sha512-T8sWAIbkSyAjkwTcaEc3Iu0o9A27X1/kdXrizhZkGuSKScRQtRzclfAMpOTcGdXCsqxeWlpGy3XjqaW8CpLORg=="],
+    "@moonwitness/orm-corpus/@moonwitness/knowledge/ajv": ["ajv@8.20.0", "", { "dependencies": { "fast-deep-equal": "^3.1.3", "fast-uri": "^3.0.1", "json-schema-traverse": "^1.0.0", "require-from-string": "^2.0.2" } }, "sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA=="],
 
-    "@moonwitness/orm-ai-routing/vitest/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-ai-usage/@vitest/coverage-v8/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-ai-usage/vitest/@vitest/mocker": ["@vitest/mocker@5.0.3", "", { "dependencies": { "@jridgewell/trace-mapping": "0.3.31", "@vitest/spy": "5.0.3", "estree-walker": "^3.0.3", "magic-string": "^1.2.3" }, "peerDependencies": { "msw": "^2.4.9", "vite": "^6.0.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["msw", "vite"] }, "sha512-T8sWAIbkSyAjkwTcaEc3Iu0o9A27X1/kdXrizhZkGuSKScRQtRzclfAMpOTcGdXCsqxeWlpGy3XjqaW8CpLORg=="],
-
-    "@moonwitness/orm-ai-usage/vitest/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-integration/@vitest/coverage-v8/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-integration/vitest/@vitest/mocker": ["@vitest/mocker@5.0.3", "", { "dependencies": { "@jridgewell/trace-mapping": "0.3.31", "@vitest/spy": "5.0.3", "estree-walker": "^3.0.3", "magic-string": "^1.2.3" }, "peerDependencies": { "msw": "^2.4.9", "vite": "^6.0.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["msw", "vite"] }, "sha512-T8sWAIbkSyAjkwTcaEc3Iu0o9A27X1/kdXrizhZkGuSKScRQtRzclfAMpOTcGdXCsqxeWlpGy3XjqaW8CpLORg=="],
-
-    "@moonwitness/orm-integration/vitest/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-knowledge/@vitest/coverage-v8/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-knowledge/vitest/@vitest/mocker": ["@vitest/mocker@5.0.3", "", { "dependencies": { "@jridgewell/trace-mapping": "0.3.31", "@vitest/spy": "5.0.3", "estree-walker": "^3.0.3", "magic-string": "^1.2.3" }, "peerDependencies": { "msw": "^2.4.9", "vite": "^6.0.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["msw", "vite"] }, "sha512-T8sWAIbkSyAjkwTcaEc3Iu0o9A27X1/kdXrizhZkGuSKScRQtRzclfAMpOTcGdXCsqxeWlpGy3XjqaW8CpLORg=="],
-
-    "@moonwitness/orm-knowledge/vitest/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-notification/@vitest/coverage-v8/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-notification/vitest/@vitest/mocker": ["@vitest/mocker@5.0.3", "", { "dependencies": { "@jridgewell/trace-mapping": "0.3.31", "@vitest/spy": "5.0.3", "estree-walker": "^3.0.3", "magic-string": "^1.2.3" }, "peerDependencies": { "msw": "^2.4.9", "vite": "^6.0.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["msw", "vite"] }, "sha512-T8sWAIbkSyAjkwTcaEc3Iu0o9A27X1/kdXrizhZkGuSKScRQtRzclfAMpOTcGdXCsqxeWlpGy3XjqaW8CpLORg=="],
-
-    "@moonwitness/orm-notification/vitest/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-organization/@vitest/coverage-v8/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-organization/vitest/@vitest/mocker": ["@vitest/mocker@5.0.3", "", { "dependencies": { "@jridgewell/trace-mapping": "0.3.31", "@vitest/spy": "5.0.3", "estree-walker": "^3.0.3", "magic-string": "^1.2.3" }, "peerDependencies": { "msw": "^2.4.9", "vite": "^6.0.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["msw", "vite"] }, "sha512-T8sWAIbkSyAjkwTcaEc3Iu0o9A27X1/kdXrizhZkGuSKScRQtRzclfAMpOTcGdXCsqxeWlpGy3XjqaW8CpLORg=="],
-
-    "@moonwitness/orm-organization/vitest/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-paas/@vitest/coverage-v8/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-paas/vitest/@vitest/mocker": ["@vitest/mocker@5.0.3", "", { "dependencies": { "@jridgewell/trace-mapping": "0.3.31", "@vitest/spy": "5.0.3", "estree-walker": "^3.0.3", "magic-string": "^1.2.3" }, "peerDependencies": { "msw": "^2.4.9", "vite": "^6.0.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["msw", "vite"] }, "sha512-T8sWAIbkSyAjkwTcaEc3Iu0o9A27X1/kdXrizhZkGuSKScRQtRzclfAMpOTcGdXCsqxeWlpGy3XjqaW8CpLORg=="],
-
-    "@moonwitness/orm-paas/vitest/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-request/@vitest/coverage-v8/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-request/vitest/@vitest/mocker": ["@vitest/mocker@5.0.3", "", { "dependencies": { "@jridgewell/trace-mapping": "0.3.31", "@vitest/spy": "5.0.3", "estree-walker": "^3.0.3", "magic-string": "^1.2.3" }, "peerDependencies": { "msw": "^2.4.9", "vite": "^6.0.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["msw", "vite"] }, "sha512-T8sWAIbkSyAjkwTcaEc3Iu0o9A27X1/kdXrizhZkGuSKScRQtRzclfAMpOTcGdXCsqxeWlpGy3XjqaW8CpLORg=="],
-
-    "@moonwitness/orm-request/vitest/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-storage/@vitest/coverage-v8/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-storage/vitest/@vitest/mocker": ["@vitest/mocker@5.0.3", "", { "dependencies": { "@jridgewell/trace-mapping": "0.3.31", "@vitest/spy": "5.0.3", "estree-walker": "^3.0.3", "magic-string": "^1.2.3" }, "peerDependencies": { "msw": "^2.4.9", "vite": "^6.0.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["msw", "vite"] }, "sha512-T8sWAIbkSyAjkwTcaEc3Iu0o9A27X1/kdXrizhZkGuSKScRQtRzclfAMpOTcGdXCsqxeWlpGy3XjqaW8CpLORg=="],
-
-    "@moonwitness/orm-storage/vitest/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-workflow/@vitest/coverage-v8/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/orm-workflow/vitest/@vitest/mocker": ["@vitest/mocker@5.0.3", "", { "dependencies": { "@jridgewell/trace-mapping": "0.3.31", "@vitest/spy": "5.0.3", "estree-walker": "^3.0.3", "magic-string": "^1.2.3" }, "peerDependencies": { "msw": "^2.4.9", "vite": "^6.0.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["msw", "vite"] }, "sha512-T8sWAIbkSyAjkwTcaEc3Iu0o9A27X1/kdXrizhZkGuSKScRQtRzclfAMpOTcGdXCsqxeWlpGy3XjqaW8CpLORg=="],
-
-    "@moonwitness/orm-workflow/vitest/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
-
-    "@moonwitness/research/vitest/@vitest/coverage-v8": ["@vitest/coverage-v8@5.0.3", "", { "dependencies": { "@bcoe/v8-coverage": "^1.0.2", "@vitest/istanbul-lib-coverage": "^1.0.0", "@vitest/istanbul-lib-report": "^1.0.0", "ast-v8-to-istanbul": "^1.0.5", "magicast": "^0.5.4", "obug": "^2.1.4", "std-env": "^4.2.0", "tinyrainbow": "^3.1.1" }, "peerDependencies": { "@vitest/browser": "5.0.3", "vitest": "5.0.3" }, "optionalPeers": ["@vitest/browser"] }, "sha512-+klsyz7BvT1vCU28Zkfzms1Ia78XD0V41U3FUtRaa3S+vOr/EXvK1O6BvVD7l1RzEjm6SONR2aybOvDDf9u0mQ=="],
-
-    "@moonwitness/research/vitest/@vitest/mocker": ["@vitest/mocker@5.0.3", "", { "dependencies": { "@jridgewell/trace-mapping": "0.3.31", "@vitest/spy": "5.0.3", "estree-walker": "^3.0.3", "magic-string": "^1.2.3" }, "peerDependencies": { "msw": "^2.4.9", "vite": "^6.0.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["msw", "vite"] }, "sha512-T8sWAIbkSyAjkwTcaEc3Iu0o9A27X1/kdXrizhZkGuSKScRQtRzclfAMpOTcGdXCsqxeWlpGy3XjqaW8CpLORg=="],
-
-    "@moonwitness/research/vitest/obug": ["obug@2.2.1", "", {}, "sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q=="],
+    "@moonwitness/research/ajv/json-schema-traverse": ["json-schema-traverse@1.0.0", "", {}, "sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug=="],
 
     "@vitest/coverage-v8/vitest/@vitest/coverage-v8": ["@vitest/coverage-v8@5.0.3", "", { "dependencies": { "@bcoe/v8-coverage": "^1.0.2", "@vitest/istanbul-lib-coverage": "^1.0.0", "@vitest/istanbul-lib-report": "^1.0.0", "ast-v8-to-istanbul": "^1.0.5", "magicast": "^0.5.4", "obug": "^2.1.4", "std-env": "^4.2.0", "tinyrainbow": "^3.1.1" }, "peerDependencies": { "@vitest/browser": "5.0.3", "vitest": "5.0.3" }, "optionalPeers": ["@vitest/browser"] }, "sha512-+klsyz7BvT1vCU28Zkfzms1Ia78XD0V41U3FUtRaa3S+vOr/EXvK1O6BvVD7l1RzEjm6SONR2aybOvDDf9u0mQ=="],
 
     "@vitest/coverage-v8/vitest/@vitest/mocker": ["@vitest/mocker@5.0.3", "", { "dependencies": { "@jridgewell/trace-mapping": "0.3.31", "@vitest/spy": "5.0.3", "estree-walker": "^3.0.3", "magic-string": "^1.2.3" }, "peerDependencies": { "msw": "^2.4.9", "vite": "^6.0.0 || ^7.0.0 || ^8.0.0" }, "optionalPeers": ["msw", "vite"] }, "sha512-T8sWAIbkSyAjkwTcaEc3Iu0o9A27X1/kdXrizhZkGuSKScRQtRzclfAMpOTcGdXCsqxeWlpGy3XjqaW8CpLORg=="],
 
-    "eslint/ajv/json-schema-traverse": ["json-schema-traverse@0.4.1", "", {}, "sha512-xbbCH5dCYU5T8LcEhhuh7HJ88HXuW3qsI3Y0zOZFKfZEHcpWiHU/Jxzk629Brsab/mMiHQti9wMP+845RPe3Vg=="],
+    "ajv-formats/ajv/json-schema-traverse": ["json-schema-traverse@1.0.0", "", {}, "sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug=="],
+
+    "fast-json-stringify/ajv/fast-uri": ["fast-uri@3.1.9", "", {}, "sha512-hS/0Wt3Ya043oKXs0sIxrMpKQITXhMLIrVAKKXi4gozGC9v7YRWVnXIZzjNPTO02M9BdxLCWqK1yRXgNziVyJQ=="],
+
+    "fast-json-stringify/ajv/json-schema-traverse": ["json-schema-traverse@1.0.0", "", {}, "sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug=="],
 
     "knex/debug/ms": ["ms@2.1.2", "", {}, "sha512-sGkPx+VjMtmA6MX27oA4FBFELFCZZ4S4XqeGOXCv68tT+jb3vk/RyaKWP0PTKyWtmLSM0b+adUTEvbs1PEaH2w=="],
 
-    "@moonwitness/orm-ai-gateway/vitest/@vitest/mocker/@vitest/spy": ["@vitest/spy@5.0.3", "", {}, "sha512-XhFysQTB8AZ+P4gMi+Lpo99vg2AZi0qKpaB9yXQl37+CaMEAPO3iH/wGVnSyL5MPERiLezpqTVtrR6UZH5GCXg=="],
+    "objection/ajv/json-schema-traverse": ["json-schema-traverse@1.0.0", "", {}, "sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug=="],
 
-    "@moonwitness/orm-ai-routing/vitest/@vitest/mocker/@vitest/spy": ["@vitest/spy@5.0.3", "", {}, "sha512-XhFysQTB8AZ+P4gMi+Lpo99vg2AZi0qKpaB9yXQl37+CaMEAPO3iH/wGVnSyL5MPERiLezpqTVtrR6UZH5GCXg=="],
-
-    "@moonwitness/orm-ai-usage/vitest/@vitest/mocker/@vitest/spy": ["@vitest/spy@5.0.3", "", {}, "sha512-XhFysQTB8AZ+P4gMi+Lpo99vg2AZi0qKpaB9yXQl37+CaMEAPO3iH/wGVnSyL5MPERiLezpqTVtrR6UZH5GCXg=="],
-
-    "@moonwitness/orm-integration/vitest/@vitest/mocker/@vitest/spy": ["@vitest/spy@5.0.3", "", {}, "sha512-XhFysQTB8AZ+P4gMi+Lpo99vg2AZi0qKpaB9yXQl37+CaMEAPO3iH/wGVnSyL5MPERiLezpqTVtrR6UZH5GCXg=="],
-
-    "@moonwitness/orm-knowledge/vitest/@vitest/mocker/@vitest/spy": ["@vitest/spy@5.0.3", "", {}, "sha512-XhFysQTB8AZ+P4gMi+Lpo99vg2AZi0qKpaB9yXQl37+CaMEAPO3iH/wGVnSyL5MPERiLezpqTVtrR6UZH5GCXg=="],
-
-    "@moonwitness/orm-notification/vitest/@vitest/mocker/@vitest/spy": ["@vitest/spy@5.0.3", "", {}, "sha512-XhFysQTB8AZ+P4gMi+Lpo99vg2AZi0qKpaB9yXQl37+CaMEAPO3iH/wGVnSyL5MPERiLezpqTVtrR6UZH5GCXg=="],
-
-    "@moonwitness/orm-organization/vitest/@vitest/mocker/@vitest/spy": ["@vitest/spy@5.0.3", "", {}, "sha512-XhFysQTB8AZ+P4gMi+Lpo99vg2AZi0qKpaB9yXQl37+CaMEAPO3iH/wGVnSyL5MPERiLezpqTVtrR6UZH5GCXg=="],
-
-    "@moonwitness/orm-paas/vitest/@vitest/mocker/@vitest/spy": ["@vitest/spy@5.0.3", "", {}, "sha512-XhFysQTB8AZ+P4gMi+Lpo99vg2AZi0qKpaB9yXQl37+CaMEAPO3iH/wGVnSyL5MPERiLezpqTVtrR6UZH5GCXg=="],
-
-    "@moonwitness/orm-request/vitest/@vitest/mocker/@vitest/spy": ["@vitest/spy@5.0.3", "", {}, "sha512-XhFysQTB8AZ+P4gMi+Lpo99vg2AZi0qKpaB9yXQl37+CaMEAPO3iH/wGVnSyL5MPERiLezpqTVtrR6UZH5GCXg=="],
-
-    "@moonwitness/orm-storage/vitest/@vitest/mocker/@vitest/spy": ["@vitest/spy@5.0.3", "", {}, "sha512-XhFysQTB8AZ+P4gMi+Lpo99vg2AZi0qKpaB9yXQl37+CaMEAPO3iH/wGVnSyL5MPERiLezpqTVtrR6UZH5GCXg=="],
-
-    "@moonwitness/orm-workflow/vitest/@vitest/mocker/@vitest/spy": ["@vitest/spy@5.0.3", "", {}, "sha512-XhFysQTB8AZ+P4gMi+Lpo99vg2AZi0qKpaB9yXQl37+CaMEAPO3iH/wGVnSyL5MPERiLezpqTVtrR6UZH5GCXg=="],
-
-    "@moonwitness/research/vitest/@vitest/mocker/@vitest/spy": ["@vitest/spy@5.0.3", "", {}, "sha512-XhFysQTB8AZ+P4gMi+Lpo99vg2AZi0qKpaB9yXQl37+CaMEAPO3iH/wGVnSyL5MPERiLezpqTVtrR6UZH5GCXg=="],
+    "@moonwitness/orm-corpus/@moonwitness/knowledge/ajv/json-schema-traverse": ["json-schema-traverse@1.0.0", "", {}, "sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug=="],
 
     "@vitest/coverage-v8/vitest/@vitest/mocker/@vitest/spy": ["@vitest/spy@5.0.3", "", {}, "sha512-XhFysQTB8AZ+P4gMi+Lpo99vg2AZi0qKpaB9yXQl37+CaMEAPO3iH/wGVnSyL5MPERiLezpqTVtrR6UZH5GCXg=="],
   }

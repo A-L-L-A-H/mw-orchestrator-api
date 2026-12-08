@@ -1,6 +1,6 @@
 import type { FastifyPluginAsync } from 'fastify';
 import { isRecord } from '@moonwitness/types';
-import { readQuranPassageSnapshot } from '@moonwitness/corpus';
+import { readQuranPassageSnapshot } from '@moonwitness/orm-corpus';
 import {
   LocalRetrievalError,
   retrieveLocalPassageChunk,

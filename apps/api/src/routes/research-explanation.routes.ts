@@ -17,7 +17,7 @@ import {
   type StoredResearchGraphRecord,
   type StoredResearchGraphRelease,
 } from '@moonwitness/orm-knowledge';
-import { readQuranPassage, readTextualWitnessPassage } from '@moonwitness/corpus';
+import { readQuranPassage, readTextualWitnessPassage } from '@moonwitness/orm-corpus';
 import type { Knex } from 'knex';
 import type { AuthContext } from '../plugins/auth.plugin.js';
 import { resolveCorpusDataRoot } from './corpus.routes.js';

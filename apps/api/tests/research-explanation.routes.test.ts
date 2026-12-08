@@ -1,6 +1,6 @@
 import Fastify from 'fastify';
 import swagger from '@fastify/swagger';
-import { readQuranPassage } from '@moonwitness/corpus';
+import { readQuranPassage } from '@moonwitness/orm-corpus';
 import type { StoredResearchGraphRelease } from '@moonwitness/orm-knowledge';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { resolveCorpusDataRoot } from '../src/routes/corpus.routes.js';

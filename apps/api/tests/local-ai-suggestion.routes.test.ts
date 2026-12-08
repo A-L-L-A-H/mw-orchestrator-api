@@ -7,7 +7,7 @@ import {
   type LocalAiFetch,
   type LocalAiResult,
 } from '@moonwitness/local-ai';
-import { readQuranPassageSnapshot, readTextualWitnessPassageSnapshot } from '@moonwitness/corpus';
+import { readQuranPassageSnapshot, readTextualWitnessPassageSnapshot } from '@moonwitness/orm-corpus';
 import { installAddons } from '@moonwitness/orm';
 import { manifest as baseManifest } from '@moonwitness/orm-base';
 import { jobsManifest } from '@moonwitness/jobs';

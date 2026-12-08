@@ -1,6 +1,6 @@
 import type { FastifyInstance, FastifyPluginAsync } from 'fastify';
 import { isRecord } from '@moonwitness/types';
-import { readQuranPassageSnapshot, readTextualWitnessPassageSnapshot } from '@moonwitness/corpus';
+import { readQuranPassageSnapshot, readTextualWitnessPassageSnapshot } from '@moonwitness/orm-corpus';
 import { generateLocalAiSuggestion } from '@moonwitness/local-ai';
 import {
   resolveConceptProfileEvidence,

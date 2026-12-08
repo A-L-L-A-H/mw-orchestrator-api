@@ -13,7 +13,7 @@ import { readProviderVault } from '../src/ai/provider-vault.js';
 
 const FIXTURE = path.resolve(
   import.meta.dirname,
-  '../../../packages/ai-routing/tests/fixtures/test.magpie-backup'
+  './fixtures/test.magpie-backup'
 );
 const FIXTURE_PASSPHRASE = 'fixture-passphrase-123';
 const MASTER = 'test-vault-master-key-0123456789abcdef';

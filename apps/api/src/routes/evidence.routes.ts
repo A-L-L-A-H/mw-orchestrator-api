@@ -5,7 +5,7 @@ import {
   resolveResearchEvidenceReference,
 } from '@moonwitness/research';
 import type { FastifyPluginAsync } from 'fastify';
-import { readQuranPassage, readTextualWitnessPassage } from '@moonwitness/corpus';
+import { readQuranPassage, readTextualWitnessPassage } from '@moonwitness/orm-corpus';
 import { resolveCorpusDataRoot } from './corpus.routes.js';
 
 import { noStore, sendNoStore } from '../http/headers.js';

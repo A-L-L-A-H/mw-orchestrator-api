@@ -2,7 +2,7 @@ import type { CorpusPassage, SourceCitation } from '@moonwitness/client';
 import type { FastifyPluginAsync } from 'fastify';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { readQuranPassage, readTextualWitnessPassage } from '@moonwitness/corpus';
+import { readQuranPassage, readTextualWitnessPassage } from '@moonwitness/orm-corpus';
 
 import { sendNoStore } from '../http/headers.js';
 const repositoryRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../..');

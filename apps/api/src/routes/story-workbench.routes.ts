@@ -6,7 +6,7 @@ import {
   type StoryMediaReference,
   type StoryVersionDocument,
 } from '@moonwitness/orm-knowledge';
-import { readTextualWitnessPassageSnapshot } from '@moonwitness/corpus';
+import { readTextualWitnessPassageSnapshot } from '@moonwitness/orm-corpus';
 import {
   parseCanonicalJson,
   validateSourceArtifactManifest,
